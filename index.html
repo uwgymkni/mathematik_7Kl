@@ -598,6 +598,40 @@ body.ml .only-s,body.ms .only-l{display:none!important}
 .wdb{display:flex;height:46px;border-radius:10px;overflow:hidden;font:700 .95rem var(--ui)}.wdb span{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;background:color-mix(in srgb,var(--f) 42%,var(--panel))}
 @media(max-width:600px){.wdr{grid-template-columns:repeat(auto-fit,minmax(58px,1fr))}}
 .wdl .btn{font-size:1.12rem;min-height:56px}.wdl .rng{font-size:1.12rem;min-height:44px}.wdl .rng *{font-size:inherit}.wdl .rng>span{min-width:1.4em}
+/* Wetten: Reihen mit Fähnchen auf der rechten Seite */
+.wtt .wts{margin:-4px 0 12px;font:500 1rem/1.42 var(--ui);color:var(--ink-2)}
+.wtl{display:grid;gap:8px}.wtr{display:grid;grid-template-columns:26px 1fr auto;align-items:center;gap:0 12px;min-height:56px;padding:6px 14px 6px 12px;border:1.5px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);text-align:left;cursor:pointer;font-family:var(--ui)}
+.wtr svg{grid-row:1/3;width:26px;height:32px;filter:drop-shadow(0 0 .6px #05070D)}.wtr svg text,.dark svg .wtz{fill:#101820!important;font:800 12px var(--ui)}.dark svg .wtz{font-size:16px!important;stroke:none!important}
+.wtr b{font:700 1.02rem/1.2 var(--ui)}.wtr .m{font:750 1.12rem/1 var(--ui)}.wtr small{grid-column:2/4;font:500 .9rem/1.3 var(--ui);color:var(--ink-2)}
+.wtr[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}.wtr.gut{border-color:#1B7A57;box-shadow:0 0 0 1px #1B7A57}.wtr.gut small{color:#1B7A57;font-weight:650}
+:root[data-theme="dark"] .wtr.gut{border-color:#3DBB88;box-shadow:0 0 0 1px #3DBB88}:root[data-theme="dark"] .wtr.gut small{color:#3DBB88}
+.wtm{margin:14px 0 0;font:500 1.02rem/1.45 var(--ui);min-height:1.45em}.wtm b{font-weight:750}.wtk{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.wtk .btn{flex:1 1 auto;justify-content:center;min-height:46px;margin:0!important;width:auto!important}
+.scn-s.eng .wtl{gap:6px}.scn-s.eng .wtr{min-height:46px;padding-block:3px}
+/* Niedriges Fenster: jede Reihe in einer Zeile, nach dem Lauf ohne Vorrede */
+.scn-s.eng2 .wtl{gap:5px}.scn-s.eng2 .wtr{display:flex;min-height:40px;padding:3px 10px;border-radius:10px}.scn-s.eng2 .wtr svg{width:18px;height:22px}.scn-s.eng2 .wtr b{white-space:nowrap}.scn-s.eng2 .wtr .m{order:3;font-size:1rem}.scn-s.eng2 .wtr small{flex:1;font-size:.82rem;line-height:1.15}
+.scn-s.eng2 .wtm{margin-top:8px;font-size:.95rem;line-height:1.34}.scn-s.eng2 .wtk{margin-top:8px}.scn-s.eng2 .wtk .btn{min-height:42px}.scn-s.eng2 .aus .wts,.scn-s.eng2 .aus .pl{display:none}.scn-s.eng2 .wts{font-size:.93rem;margin-bottom:8px}.scn-s.eng2 .wtt .q{margin-bottom:7px}
+.wtt{container:wtt/inline-size}@container wtt (min-width:560px){.wtl{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.wtk .btn{flex:0 1 auto;padding-inline:22px}}
+/* Hochkant: Bild und Reihen auf einem Schirm */
+@media (max-width:939px),(max-aspect-ratio:21/20){.scn.onwette .scn-m .mfig{max-height:51vh}.scn.onwette .scn-m .mfig.stack .mf:first-child>svg{max-height:34vh!important}.scn.onwette .scn-m .mfig.stack .mf:last-child>svg{max-height:16vh!important}.scn.onwette .scn-m .mf>.rel>canvas{height:26vh!important}.scn.onwette .scn-m .mfig.stack:has(.rel) .mf:last-child>svg{max-height:24vh!important}.scn.onwette .scn-m .mfig.tall .mf>svg{max-height:50vh!important}}
+@media (max-width:700px){.scn.onwette .mfig.tall .mf:first-child{display:none}}
+/* Auftrag und Ergebniskarte stehen bei der Wette selbst */
+body.ml .scn.onwette .stop,.scn.onwette .fin{display:none}
+/* Deine Antwort im Bild: Probeabzug mit weißem Rand, der Satz steht auf dem Rand */
+.vpr{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 20px;align-items:center;margin:14px 0 0;padding:9px;background:#FFFDF8;outline:1px solid #D9D1C2;box-shadow:0 10px 22px -16px rgba(20,17,15,.6);color:#1B1D22;max-width:56rem}
+.vprb{background:#0B0F18;overflow:hidden}.vprb svg{display:block;width:100%;height:auto}.vprb>*{animation:vprauf 1.1s ease both}.vprb svg text{font-size:19px!important;stroke:none}.vprz{display:grid;gap:3px;background:#2C3850}.vprz svg{background:#0B0F18}
+.vpr figcaption{padding:8px 12px 8px 0;font:500 1.02rem/1.45 var(--ui)}.vpr .dein{color:#B3246B;font-weight:750}.vpr.nur{grid-template-columns:1fr}.vpr.nur figcaption{padding:8px 12px}
+@keyframes vprauf{from{opacity:0;filter:brightness(2.4) blur(5px)}}
+@media (max-width:700px){.vprb svg text{font-size:24px!important}.vpr{grid-template-columns:1fr}.vpr figcaption{padding:10px 8px 6px}}
+@media (prefers-reduced-motion:reduce){.vprb>*{animation:none}.brett{transition:none!important}}
+@media print{.vpr{box-shadow:none}}
+.ent{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 16px}
+.ent-b{position:relative;min-width:min(23rem,80vw);height:58px;border:7px solid #FFFDF8;outline:1px solid #D9D1C2;background:#14110F;box-shadow:0 8px 18px -12px rgba(20,17,15,.55);overflow:hidden;display:grid;place-items:center;transform:rotate(-.6deg);transition:background 2.2s ease .15s}
+.ent-b>*{grid-area:1/1;white-space:nowrap;padding:0 18px}.ent-v{color:#A99F92;font:500 .95rem var(--ui);transition:opacity .5s}
+.ent-h{font:800 1.28rem/1 var(--ui);color:#14110F;opacity:0;filter:blur(7px);transition:opacity 1.9s ease .35s,filter 2s ease .35s}
+.ent.entw .ent-b{background:#EFE7D8}.ent.entw .ent-v{opacity:0}.ent.entw .ent-h{opacity:1;filter:none}
+.ent-k{border:0;background:none;color:var(--ink-3);font:600 .92rem var(--ui);text-decoration:underline;text-underline-offset:.25em;min-height:44px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.ent-b,.ent-v,.ent-h{transition:none}}
+.vst4t{position:absolute;right:16px;top:14px;margin:0;font:700 .84rem/1.2 var(--ui);color:var(--ink-2);background:var(--panel-2);border-radius:7px;padding:6px 9px}.vst4 section:has(.vst4t){padding-top:52px}
 /* Denkfalle */
 .felix.denkfalle .fxh{color:var(--dy)}
 
@@ -1967,6 +2001,103 @@ function widerleg(W, claim, resolve, onOpen) {
     raum.append(h('p', { class: 'wda', html: `<b>${v ? 'Dann versuch, sie zu Fall zu bringen.' : 'Dann zeig es.'}</b> ${W.auf}` })); const m = (gut, s) => { st.innerHTML = s; if (gut && !ende) schluss('Widerlegt.', (tipp ? 'Dein erster Tipp war „stimmt“. ' : '') + W.gut); }; W.bau(raum, m);
     raum.append(st, btn('Es gibt kein Gegenbeispiel', () => { if (ende) return; W.wahr ? schluss(tipp ? 'Genau.' : 'So ist es.', W.kein) : schluss('Doch, es gibt eines.', W.gut); }, 'ghost wda')); setTimeout(() => raum.scrollIntoView({ block: 'nearest', behavior: RM.matches ? 'auto' : 'smooth' }), 60); }), raum); return root;
 }
+/* ================= Wetten (28.12.2026): Zuerst stecken die Reihen ihre Fähnchen, dann läuft das Bild =================
+   s.wette = wette(s, o) legt vor die Szene eine eigene Seite. Im Lehrermodul stecken drei Reihen, im Schülermodul du. Aus jeder Runde bleibt im Diagramm ein Punkt stehen.
+   o.q Frage · o.sub Zusatz · o.von, o.bis, o.fein, o.nah Achse · o.start, o.nochmal, o.weiter Knöpfe · o.tipp Hinweis in der Zeile · o.sag(v) Stelle · o.wert(v) Ergebnis, kleiner ist besser · o.lies(v) Ergebnis als Text · o.tausch, o.bei: nach dem Lauf steht das Ergebnis groß und die Stelle klein
+   o.mal(K, an) zeichnet die Fähnchen · o.lauf(K, fertig) lässt das Bild laufen · o.satz(K, b, klasse) Text danach · o.gut Satz für die beste Reihe · o.um(an) schaltet die Szene um · o.solo: Es kommt keine Szene dahinter */
+const WFB = ['#5FE3A6', '#9DB0FF', '#FFB04D'];
+function wette(s, o) {
+  let klasse, K, huelle = null, an = 0, stand = 'setz', griff = -1, runde = 0, zu = null, offen = false;
+  const pl = h('div', { class: 'pl' }), liste = h('div', { class: 'wtl' }), meld = h('div', { class: 'wtm', role: 'status' }), kn = h('div', { class: 'wtk' });
+  const sag = t => { meld.innerHTML = t.replace(/(\d) (%|€|m|cm|cm³|s|km|km\/h)(?![\wäöü³])/g, '$1\u00a0$2'); };
+  const start = () => { klasse = MODE !== 's'; K = (klasse ? ['Reihe 1', 'Reihe 2', 'Reihe 3'] : ['Dein Tipp']).map((n, i) => ({ v: null, e: null, c: WFB[i], n, z: klasse ? i + 1 : '' })); an = 0; stand = 'setz'; griff = -1; pl.textContent = klasse ? 'Wette der drei Reihen' : 'Dein Tipp zuerst'; hinweis(); zeig(); };
+  const hinweis = () => sag(runde && K.every(k => k.v != null) ? (klasse ? 'Schiebt die Fähnchen und startet noch einmal.' : 'Schieb dein Fähnchen und starte noch einmal.') + (o.bleibt ? ' ' + o.bleibt : '') : K.every(k => k.v != null) ? (klasse ? 'Alle Fähnchen stecken. Wer sich noch umentscheidet, schiebt seines.' : 'Dein Fähnchen steckt. Du kannst es noch schieben.') : klasse ? 'Jede Reihe einigt sich und steckt ein Fähnchen.' : 'Schätz zuerst und steck dein Fähnchen.');
+  const best = () => { const F = K.filter(k => k.e != null); return F.length ? Math.min(...F.map(k => k.e)) : null; };
+  const BF = c => `<svg viewBox="0 0 26 32" aria-hidden="true"><path d="M4 31V2" stroke="${c.c}" stroke-width="3" stroke-linecap="round"/><path d="M4 2H25L20 8.500L25 15H4Z" fill="${c.c}"/>${c.z ? `<text x="11.500" y="12.700" text-anchor="middle">${c.z}</text>` : ''}</svg>`;
+  function zeig() {
+    huelle && huelle.classList.toggle('aus', stand === 'aus');    if (offen) o.mal(K, stand === 'setz' ? an : -1); const b = stand === 'aus' ? best() : null;
+    liste.replaceChildren(...K.map((k, i) => {
+      const g = b != null && k.e != null && Math.abs(k.e - b) < 1e-9, z = h('button', { class: 'wtr' + (g && klasse ? ' gut' : ''), type: 'button', 'aria-pressed': String(stand === 'setz' && i === an), html: BF(k) });
+      const T = o.tausch && k.e != null; z.append(h('b', {}, k.n), h('span', { class: 'm' }, k.v == null ? '' : T ? o.lies(k.v) : o.sag(k.v)), h('small', {}, k.e != null ? (T ? o.bei + ' ' + o.sag(k.v) : o.lies(k.v)) + (g && klasse && K.filter(x => x.e != null).length > 1 ? ', ' + o.gut : '') : stand === 'lauf' && k.v != null ? 'läuft …' : k.v != null ? 'gesteckt' : i === an && stand === 'setz' ? o.tipp : 'noch kein Fähnchen'));
+      z.onclick = () => { if (stand !== 'setz') return; an = i; zeig(); }; z.onkeydown = e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (!d) return; e.preventDefault(); e.stopPropagation(); an = i; taste(d * (e.shiftKey ? 10 : 1)); liste.children[i].focus(); };
+      return z;
+    }));
+    const w = o.solo ? null : btn(runde ? o.weiter : 'Ohne Wette weiter', () => zu && zu(), stand === 'aus' ? 'primary' : 'ghost');
+    kn.replaceChildren(...(stand === 'aus' ? [btn(o.nochmal, () => { stand = 'setz'; K.forEach(k => k.e = null); hinweis(); zeig(); }, o.solo ? '' : ''), w] : [(() => { const b = btn(o.start, los, 'primary'); b.disabled = stand === 'lauf'; return b; })(), w]).filter(Boolean));
+  }
+  const auf = () => { if (stand === 'aus') { stand = 'setz'; K.forEach(k => k.e = null); } };
+  const setz = (i, v) => { K[i].v = clamp(+(Math.round(v / o.fein) * o.fein).toFixed(4), o.von, o.bis); };
+  function greif(v, neu) { if (stand === 'lauf') return; if (neu) { auf(); const j = K.reduce((b, k, i) => k.v != null && Math.abs(k.v - v) < (b < 0 ? o.nah : Math.abs(K[b].v - v)) ? i : b, -1); griff = j < 0 ? an : j; an = griff; } if (griff < 0) return; setz(griff, v); zeig(); }
+  function loslassen() { if (griff < 0) return; griff = -1; const f = K.findIndex(k => k.v == null); if (f >= 0) an = f; hinweis(); zeig(); }
+  function taste(d) { if (stand === 'lauf') return; auf(); setz(an, K[an].v == null ? (o.von + o.bis) / 2 : K[an].v + d * o.fein); hinweis(); zeig(); }
+  function los() {
+    const F = K.filter(k => k.v != null); if (!F.length) return sag(klasse ? 'Zuerst braucht es mindestens ein Fähnchen.' : 'Steck zuerst dein Fähnchen.');
+    stand = 'lauf'; sag(o.laeuft || ''); zeig(); insBild(); o.lauf(F, () => { stand = 'aus'; runde++; F.forEach(k => k.e = o.wert(k.v)); zeig(); const b = F.reduce((x, k) => k.e < x.e ? k : x, F[0]); sag(o.satz(F, b, klasse)); o.fertig && o.fertig(b); });
+  }
+  /* Hochkant und am Handy steht der Knopf unter dem Bild: beim Start das Bild holen */
+  const insBild = () => { const m = kn.closest('.scn') && kn.closest('.scn').querySelector('.scn-m'); if (!m) return; const r = m.getBoundingClientRect(), k = [...document.querySelectorAll('.topbar,#portal')].reduce((a, e) => Math.max(a, e.getBoundingClientRect().bottom), 0); if (r.top < k - 4) scrollBy({ top: r.top - k - 8, behavior: RM.matches ? 'auto' : 'smooth' }); };
+  start(); s.hidden.push(() => { if (stand === 'lauf') { o.halt && o.halt(); stand = 'setz'; hinweis(); zeig(); } });
+  return { greif, loslassen, taste, solo: !!o.solo, offen: () => offen, modus() { if ((MODE !== 's') !== klasse) { o.halt && o.halt(); start(); } },
+    schalt(x) { offen = x; this.modus(); o.um && o.um(x); if (x) zeig(); }, seite(f) { zu = f; return huelle = h('div', { class: 'tippq wtt' }, pl, h('p', { class: 'q', html: o.q }), o.sub ? h('p', { class: 'wts', html: o.sub }) : null, liste, meld, kn); } };
+}
+/* Fähnchen im Bild; stehen zwei dicht beieinander, bekommt das hintere eine längere Stange */
+function fahnen(G, K, an, X, y, rechts) {
+  G.innerHTML = ''; K.forEach((k, i) => { if (k.v == null) return; const x = X(k.v), t = K.slice(0, i).filter(q => q.v != null && Math.abs(X(q.v) - x) < 34).length, H = 44 + t * 26, l = x + 40 > rechts ? -1 : 1, g = S('g', { transform: `translate(${x} ${y})` }, G); S('path', { d: `M0 0V${-H}`, stroke: k.c, 'stroke-width': i === an ? 4.5 : 3, 'stroke-linecap': 'round' }, g); S('path', { d: `M0 ${-H}h${34 * l}l${-8 * l} 11l${8 * l} 11h${-34 * l}z`, fill: k.c }, g); S('circle', { r: 5.5, fill: k.c, stroke: '#05070D', 'stroke-width': 1.5 }, g); if (k.z) S('text', { x: 13 * l, y: -H + 16.5, 'text-anchor': 'middle', class: 'wtz', text: k.z }, g); });
+}
+/* Punkt im Diagramm, der von jeder Runde stehen bleibt; ältere Runden werden kleiner */
+const altePunkte = G => { [...G.children].forEach(c => { c.setAttribute('r', 5); c.setAttribute('opacity', .55); }); };
+/* ---------- Drei Schachteln: Schnittlänge stecken, falten, mit Reis füllen ---------- */
+const SCHPKT = [];
+function schachtelWette(el, s) {
+  let K = [], u = 0, fu = 0, film = null; const L = BL / 10, B = BB / 10, FARBE = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+  const sc = scene3d({ h: 300, span: 10, c: [0, 0, .3], yaw: -.3, pitch: .74, dist: 26, drag: false }), cy = Math.cos(.3), sy = Math.sin(.3);
+  const kiste = (g, d, k) => {
+    const c = (k.v || 0) / 10, a = u * Math.PI / 2, co = Math.cos(a) * c, si = Math.sin(a) * c, P = ([x, y, z]) => [x - L / 2 + d * cy, y - B / 2 + d * sy, z], poly = (p, col, op) => g.poly(p.map(P), col, op), o = { sk: .55 }, F = FARBE(k.c);
+    poly([[c, c, 0], [L - c, c, 0], [L - c, B - c, 0], [c, B - c, 0]], C3.card, { sk: .55, bias: .3 });
+    if (c) {
+      poly([[c, c, 0], [c, B - c, 0], [c - co, B - c, si], [c - co, c, si]], C3.card, o); poly([[L - c, c, 0], [L - c, B - c, 0], [L - c + co, B - c, si], [L - c + co, c, si]], C3.card, o); poly([[c, c, 0], [L - c, c, 0], [L - c, c - co, si], [c, c - co, si]], C3.card, o); poly([[c, B - c, 0], [L - c, B - c, 0], [L - c, B - c + co, si], [c, B - c + co, si]], C3.card, o);
+      if (u < .98) for (const [x, y] of [[0, 0], [L - c, 0], [0, B - c], [L - c, B - c]]) poly([[x, y, 0], [x + c, y, 0], [x + c, y + c, 0], [x, y + c, 0]], F, { a: .8 * (1 - u), sa: 1 - u, flat: true, bias: .2 });
+      if (fu > 0) { const z = si * fu; poly([[c, c, z], [L - c, c, z], [L - c, B - c, z], [c, B - c, z]], [246, 238, 216], { sk: .82, flat: true }); }
+    }
+    g.text(P([L / 2, -.42, 0]), k.n, F, { top: true, size: 15, w: 700 }); if (k.v != null) g.text(P([L / 2, B, si + .42]), fu >= 1 ? fmt(BV(k.v), 0) + ' cm³' : fmt(k.v, 1) + ' cm', fu >= 1 ? F : C3.ink, { top: true, size: fu >= 1 ? 19 : 15, w: 750 });
+  };
+  sc.set((g, st) => { const r = sc.cv.getBoundingClientRect(), n = Math.max(1, K.length); st.zoom = Math.min(r.width / (n * 3.3 + .5), r.height / 3.25) * 10 / Math.min(r.width, r.height * 1.7); K.forEach((k, i) => kiste(g, (i - (n - 1) / 2) * 3.3, k)); });
+  const pl = new Plot({ H: 278, x0: 0, x1: 10.5, y0: 0, y1: 1250, pl: 64, pb: 60 }); pl.axes({ xt: 1, yt: 250, yl: 'Inhalt in cm³', yc: ' ' }); S('text', { x: pl.X(5.25), y: 270, 'text-anchor': 'middle', class: 'lb', text: 'Schnittlänge x in cm' }, pl.svg); const wp = S('g', {}, pl.g.over), wm = S('g', {}, pl.g.over), wf = S('g', {}, pl.g.top);
+  const zeigP = F => { wm.innerHTML = ''; F.forEach(k => { const x = pl.X(k.v), y = pl.Y(BV(k.v) * fu); S('path', { d: `M${x} ${pl.Y(0)}V${y}`, stroke: k.c, 'stroke-width': 2.5, opacity: .55 }, wm); S('circle', { cx: x, cy: y, r: 9, fill: k.c, stroke: '#05070D', 'stroke-width': 2 }, wm); }); };
+  const W = s.wette = wette(s, {
+    solo: true, q: 'Wie lang soll der Schnitt sein, damit am meisten hineinpasst?', sub: 'An jeder Ecke eines A4-Blatts kommt ein Quadrat weg, dann werden die Ränder hochgeklappt.', von: 0, bis: 10.5, fein: .1, nah: .5, tipp: 'unten auf die Achse tippen', start: 'Falten und füllen', nochmal: 'Noch einmal, andere Schnitte', bleibt: 'Die Punkte von vorhin bleiben stehen.', laeuft: 'Gefüllt wird mit Reis, bis zum Rand.',
+    sag: v => fmt(v, 1) + ' cm', wert: v => -BV(v), lies: v => fmt(BV(v), 0) + ' cm³', tausch: true, bei: 'Schnitt', gut: 'die größte',
+    mal(k, an) { if (an >= 0 && (u || fu)) { u = fu = 0; wm.innerHTML = ''; } K = k; sc.render(); fahnen(wf, k, an, x => pl.X(x), pl.Y(0), pl.X(10.5)); },
+    lauf(F, fertig) { altePunkte(wp); film = tween(1.7, a => { u = ease(a); sc.render(); }, () => { film = tween(2, a => { fu = Math.max(.001, a); sc.render(); zeigP(F); }, () => { fu = 1; sc.render(); wm.innerHTML = ''; F.forEach(k => { SCHPKT.push([k.v, k.c]); S('circle', { cx: pl.X(k.v), cy: pl.Y(BV(k.v)), r: 9, fill: k.c, stroke: '#05070D', 'stroke-width': 2 }, wp); }); fertig(); }); }); },
+    halt() { film && film.stop(); u = fu = 0; wm.innerHTML = ''; sc.render(); },
+    satz(F, b, klasse) { const z = BV(BXM) - BV(b.v), V = fmt(BV(b.v), 0); return (klasse && F.length > 1 ? `<b>${b.n} hat die größte Schachtel,</b> ${V} cm³. Was habt ihr euch überlegt?` : `<b>In ${klasse ? 'die' : 'deine'} Schachtel passen ${V} cm³ Reis.</b>`) + (z < 3 ? ' Mehr geht aus diesem Blatt fast nicht heraus.' : ` Es geht noch ${fmt(z, 0)} cm³ mehr.`); },
+    fertig() { s.done('<b>Aus jedem Versuch ist ein Punkt geworden.</b> Im nächsten Schritt siehst du die ganze Kurve, auf der sie liegen.'); }
+  });
+  pl.drag((p, st) => W.greif(p.x, st), () => W.loslassen()); sym(pl.svg, d => W.taste(d), 'Schnittlänge, mit den Pfeiltasten in Millimetern verschiebbar');
+  el.append(dstage(sc.el, pl.svg));
+}
+/* ---------- Sprung aus der Stratosphäre: Wann ist er am schnellsten? ---------- */
+function sprungWette(el, s) {
+  const { Tm, tmax, VV, HH } = STR, ch = 560, sv = S('svg', { viewBox: `0 0 300 ${ch}`, class: 'plot' }), id = 'hi' + (++_pid), lg = S('linearGradient', { id, x1: 0, x2: 0, y1: 0, y2: 1 }, S('defs', {}, sv)); let film = null;
+  [[0, '#0A1220'], [.4, '#10294A'], [.75, '#2A5F92'], [1, '#8CC2E2']].forEach(([o, c]) => S('stop', { offset: o, 'stop-color': c }, lg)); const Yk = km => 20 + (40 - km) / 40 * (ch - 50); S('rect', { x: 70, y: 20, width: 110, height: ch - 50, rx: 10, fill: `url(#${id})` }, sv);
+  for (let k = 0; k <= 40; k += 5) { S('line', { x1: 62, x2: 70, y1: Yk(k), y2: Yk(k), stroke: 'rgba(255,255,255,.4)' }, sv); S('text', { x: 56, y: Yk(k) + 4, 'text-anchor': 'end', text: k + ' km' }, sv); }
+  [[11, 'Verkehrsflugzeug'], [8.85, 'Mount Everest'], [39, 'Absprung']].forEach(([k, l]) => { S('line', { x1: 70, x2: 180, y1: Yk(k), y2: Yk(k), stroke: 'rgba(255,255,255,.3)', 'stroke-dasharray': '3 4' }, sv); S('text', { x: 187, y: Yk(k) + 4, text: l, style: 'font-size:12.5px' }, sv); });
+  const spur = S('line', { x1: 125, x2: 125, y1: Yk(38.97), y2: Yk(38.97), stroke: '#F2C14E', 'stroke-width': 2, opacity: .6 }, sv), jm = S('circle', { cx: 125, cy: Yk(38.97), r: 8, fill: '#F2C14E', stroke: '#05070D', 'stroke-width': 2.5 }, sv);
+  const pl = new Plot({ W: 480, H: 650, x0: 0, x1: Tm, y0: 0, y1: 1500, pl: 62, pr: 22, pb: 40 }); pl.axes({ yl: 'Tempo in km/h', yc: ' ', xt: 60, yt: 250, xf: v => v + ' s' });
+  const cu = pl.path('curve', { stroke: 'var(--dx)', 'stroke-width': 4 }), gm = pl.line('over', { stroke: 'var(--gold)', 'stroke-width': 2.5, 'stroke-dasharray': '7 6' }), dA = pl.dot('top', { fill: 'var(--dx)', r: 8 }), gt = pl.text('top', { class: 'lb', style: 'fill:var(--gold)' }), wf = S('g', {}, pl.g.top), v = t => sat(VV, t) * 3.6;
+  const zeig = t => { jm.setAttribute('cy', Yk(sat(HH, t) / 1000)); spur.setAttribute('y2', Yk(sat(HH, t) / 1000)); if (t > 0) cu.f(v, 0, t, 400); else cu.setAttribute('d', ''); dA.at(t, v(t)); }, ende = an => { gm.style.display = gt.style.display = an ? '' : 'none'; if (an) { gm.to(tmax, 0, tmax, v(tmax)); gt.at(tmax, v(tmax), `nach ${fmt(tmax, 0)} s: ${fmt(v(tmax), 0)} km/h`, 6, -14); } }; let frisch = true; zeig(0); ende(false);
+  const W = s.wette = wette(s, {
+    solo: true, q: 'Wann ist er am schnellsten?', sub: 'Absprung in 39 km Höhe. Er fällt rund vier Minuten, dann geht der Schirm auf.', von: 0, bis: Math.floor(Tm), fein: 2, nah: 10, tipp: 'auf die Zeitachse tippen', start: 'Absprung', nochmal: 'Noch ein Sprung', laeuft: 'Fünfzigfaches Tempo.',
+    sag: t => fmt(t, 0) + ' s', wert: t => Math.abs(t - tmax), lies: t => Math.abs(t - tmax) < 2 ? 'genau getroffen' : `${fmt(Math.abs(t - tmax), 0)} s zu ${t < tmax ? 'früh' : 'spät'}`, gut: 'am nächsten',
+    mal(k, an) { if (an >= 0 && !frisch) { frisch = true; zeig(0); ende(false); } fahnen(wf, k, an, x => pl.X(x), pl.Y(0), pl.X(Tm)); },
+    lauf(F, fertig) { frisch = false; film = tween(Tm / 50, u => zeig(u * Tm), () => { ende(true); fertig(); }); },
+    halt() { film && film.stop(); zeig(0); ende(false); },
+    satz: (F, b, klasse) => `<b>Schon nach rund ${Math.round(tmax / 10) * 10} Sekunden,</b> mit etwa ${fmt(Math.round(v(tmax) / 10) * 10, 0)} km/h. Danach fällt er noch über drei Minuten und wird dabei immer langsamer.${klasse ? ' Woran könnte das liegen?' : ''}`,
+    fertig() { s.done(); }
+  });
+  pl.drag((p, st) => W.greif(p.x, st), () => W.loslassen()); sym(pl.svg, d => W.taste(d), 'Zeitpunkt, mit den Pfeiltasten verschiebbar');
+  el.append(h('div', { class: 'cols left' }, dstage(sv), dstage(pl.svg)));
+}
 function felix(claim, resolve, onOpen) {
   const wd = WID[BUILD_ID.replace(/\d+$/, n => +n + 1)]; if (wd) return widerleg(wd, claim, resolve, onOpen);
   const res = h('div', { class: 'fxr', hidden: true }, resolve.map(r => typeof r === 'string' ? P(r) : r));
@@ -2308,6 +2439,7 @@ function setMode(m) {
   document.querySelectorAll('.tmode button').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.m === MODE)));
   /* Merksätze im Schülermodus nach erledigtem Auftrag offen */
   Object.entries(CTX).forEach(([cid, c]) => { if (!c.merk) return; const [id, i] = cid.split('/'); if (MODE === 's' && isDone(id, +i)) c.merk.open(true); });
+  Object.values(CTX).forEach(c => c.wette && c.wette.modus());
   updRail(); updTop();
   if (CURRENT && CURRENT.startsWith('k-')) showChapter(CURRENT.slice(2));
 }
@@ -2670,11 +2802,12 @@ function arrange(def, i, pan, cfg, G) {
   const rk = x => x.t === 'ctl' ? 0 : x.t === 'mini' ? 1 : x.e.matches('.term') ? -1 : x.e.matches('.lcd') ? 2 : x.e.matches('.say,.say2') ? 3 : 4; rest.sort((a, b) => rk(a) - rk(b));
   const mask = (kids, board) => h('div', { class: 'mask' + (board ? ' board' : '') }, h('div', { class: 'zin' }, kids)), nameOf = x => x.e.matches('.steps') ? 'Rechnung' : x.e.matches('.felix') ? 'Denkfalle' : x.e.matches('.predict') ? 'Tipp' : '';
   const wideAsk = x => x.e.matches('.steps,.wdl') || !!x.e.querySelector('.pairs,.gpick') || cfg.wide;
-  const tp = TIPP[key]; let tippSel = null;
+  const tp = TIPP[key], wt = ctx.wette; let tippSel = null;
+  if (wt && figBox) addPage('Wette', figBox, [wt.seite(() => goPage(1))], Object.assign({ wette: true }, wt.solo ? {} : { tipp: true }));
   if (tp && figBox) { const bs = tp[1].map((o, k) => { const b = h('button', { class: 'opt', type: 'button', html: o }); b.onclick = () => { tippSel = k; bs.forEach((x, j) => x.setAttribute('aria-pressed', String(j === k))); setTimeout(() => goPage(1), 380); }; return b; });
     addPage('Tipp', figBox, [h('div', { class: 'tippq' }, h('div', { class: 'pl' }, h('span', { class: 'only-l' }, 'Frage an die Klasse'), h('span', { class: 'only-s' }, 'Was glaubst du?')), h('p', { class: 'q', html: tp[0] }), h('div', { class: 'opts' }, bs), h('p', { class: 'pnote2' }, 'Ob es stimmt, zeigt sich gleich beim Ausprobieren.'), btn('Ohne Tipp weiter', () => goPage(1), 'ghost'))], { tipp: true }); }
   if (figBox && pre.length) pre.forEach(x => { const p = addPage('Tipp', figBox, [x.e], { tipp: true }), nx = btn('Jetzt ausprobieren', () => goPage(pages.indexOf(p) + 1), 'primary'); nx.hidden = true; if (rest.some(r => r.t === 'ctl') || figs.length) p.s.append(nx); x.e.addEventListener('gelöst', () => { if (pages.length > pages.indexOf(p) + 1) nx.hidden = false; }); });
-  if (figBox) addPage('Ausprobieren', figBox, rest.map(x => x.e).concat(wide.filter(() => !cfg.info).map(x => x.e)));
+  if (figBox && !(wt && wt.solo)) addPage('Ausprobieren', figBox, rest.map(x => x.e).concat(wide.filter(() => !cfg.info).map(x => x.e)));
   else if (html.length) { const m = h('div', { class: 'mhtml' + (dark ? ' stage dark' : '') }, h('div', { class: 'zin' }, html.map(x => x.e))); pre.forEach(x => { const p = addPage('Tipp', m, [x.e], { tipp: true }), nx = btn('Jetzt ausprobieren', () => goPage(1), 'primary'); nx.hidden = true; p.s.append(nx); x.e.addEventListener('gelöst', () => { nx.hidden = false; }); }); addPage('Ausprobieren', m, rest.concat(wide).map(x => x.e)); }
   const asks = (figBox || html.length ? [] : pre).concat(ask);
   if (!figBox && !html.length && asks.length && (rest.length || wide.length)) { /* Text zur Aufgabe */
@@ -2692,7 +2825,7 @@ function arrange(def, i, pan, cfg, G) {
   side.append(nav, top, ...pages.map(p => p.s), foot); if (kc) side.append(kc);
   if (merk) { const mb = h('div', { class: 'only-l merkl' }, merk); side.append(mb); }
   [...new Set(pages.map(p => p.m))].forEach(m => main.append(m));
-  function goPage(k) { cur = clamp(k, 0, pages.length - 1); const p = pages[cur]; [...main.children].forEach(m => m.classList.toggle('off', m !== p.m)); pages.forEach((q, j) => { q.s.classList.toggle('on', j === cur); if (q.b) q.b.setAttribute('aria-selected', String(j === cur)); }); scn.classList.toggle('ontipp', !!p.tipp); scn.classList.toggle('onask', !p.tipp && cur > 0 && p.m === figBox); goB.hidden = p.tipp || cur >= pages.length - 1; { const q = pages[cur + 1]; goB.innerHTML = q ? (q.info ? 'Mehr dazu' : 'Weiter: ' + q.label) : ''; goB.classList.toggle('primary', !!q && !q.info); } side.scrollTop = 0; if (pan.isConnected) requestAnimationFrame(() => ctx.shown.forEach(f => f())); }
+  function goPage(k) { cur = clamp(k, 0, pages.length - 1); const p = pages[cur]; [...main.children].forEach(m => m.classList.toggle('off', m !== p.m)); pages.forEach((q, j) => { q.s.classList.toggle('on', j === cur); if (q.b) q.b.setAttribute('aria-selected', String(j === cur)); }); scn.classList.toggle('ontipp', !!p.tipp); scn.classList.toggle('onask', !p.tipp && cur > 0 && p.m === figBox); goB.hidden = p.tipp || cur >= pages.length - 1; { const q = pages[cur + 1]; goB.innerHTML = q ? (q.info ? 'Mehr dazu' : 'Weiter: ' + q.label) : ''; goB.classList.toggle('primary', !!q && !q.info); } if (wt) { wt.schalt(!!p.wette); scn.classList.toggle('onwette', !!p.wette); } side.scrollTop = 0; if (pan.isConnected) requestAnimationFrame(() => ctx.shown.forEach(f => f())); }
   /* Was nicht ins Fenster passt: enger setzen, dann Erklärtexte auf eine eigene Seite legen */
   const fit = () => {
     if (!G.land || !side.clientHeight) return; const p = pages[cur], over = () => side.scrollHeight - side.clientHeight > 2; side.classList.remove('eng', 'eng2'); if (!over()) return; side.classList.add('eng'); if (!over()) return;
@@ -3728,7 +3861,7 @@ station({
   steps: [
     {
       t: 'Wann ist er am schnellsten?', kind: 'frage', why: 'Die meisten tippen auf „kurz vor dem Fallschirm“. Bei einem Sprung aus der Stratosphäre ist es ganz anders.', task: 'Legt euch fest und löst auf.',
-      build(el, s) { el.append(predict('In welchem Augenblick ist ein Fallschirmspringer am schnellsten?', ['unmittelbar bevor sich der Schirm öffnet', 'wenn seine Beschleunigung null ist', 'kurz nach dem Absprung'], 1, '<p>Solange die Beschleunigung positiv ist, wird er schneller. Sobald sie negativ wird, wird er langsamer. Am schnellsten ist er genau dazwischen, bei Beschleunigung null. Bei einem Sprung aus der Stratosphäre passiert das überraschend früh.</p>', () => s.done())); },
+      build(el, s) { sprungWette(el, s); },
       ext: [ext('trivia', 'Acht Millionen sahen live zu', { html: '<p>Der Sprung wurde live auf YouTube übertragen. Zur Spitzenzeit liefen mehr als acht Millionen Übertragungen gleichzeitig, damals ein Rekord für die Plattform.</p><p>Neben dem Höhenrekord stellte Baumgartner auch den Rekord für die größte im freien Fall erreichte Geschwindigkeit auf. Er durchbrach als erster Mensch ohne Fahrzeug die Schallmauer.</p>' })]
     },
     {
@@ -3845,7 +3978,7 @@ station({
   steps: [
     {
       t: 'Schätz die beste Schnittlänge', kind: 'frage', why: 'Kleine Quadrate geben eine flache Schachtel, große eine schmale. Irgendwo dazwischen liegt das Beste.', task: 'Legt euch fest und löst auf.',
-      build(el, s) { el.append(predict('Bei welcher Schnittlänge fasst die Schachtel am meisten?', ['2 cm', '4 cm', '6 cm', 'so viel wie möglich wegschneiden'], 1, '<p>Bei rund 4 cm. Im nächsten Schritt könnt ihr es ausprobieren.</p>', () => s.done())); }
+      build(el, s) { schachtelWette(el, s); }
     },
     {
       t: 'Falte die beste Schachtel', kind: 'spiel', why: 'Die Volumenkurve zeigt zu jeder Schnittlänge den Inhalt. Am höchsten Punkt liegt die Tangente waagrecht.', task: 'Finde die Schnittlänge mit dem größten Volumen, auf einen Millimeter genau.',
@@ -3864,7 +3997,7 @@ station({
         });
         const pl = new Plot({ W: 560, H: 420, x0: 0, x1: 10.5, y0: 0, y1: 1250, pl: 52 }); pl.axes({ xl: 'Schnittlänge x in cm', yl: 'Volumen in cm³', xc: ' ', yc: ' ', xt: 1, yt: 200 });
         pl.path('under', { fill: 'var(--dx)', opacity: .1, stroke: 'none' }).setAttribute('d', pl.area(BV, 0, 10.5)); pl.path('curve', { stroke: 'var(--ink)', 'stroke-width': 3.5 }).f(BV, 0, 10.5);
-        const tl = pl.line('over', { stroke: 'var(--left)', 'stroke-width': 3 }), dt = pl.dot('top', { fill: 'var(--gold)', r: 9 }), gl = pl.line('under', { stroke: 'var(--gold)', 'stroke-dasharray': '4 4' });
+        const tl = pl.line('over', { stroke: 'var(--left)', 'stroke-width': 3 }), dt = pl.dot('top', { fill: 'var(--gold)', r: 9 }), gl = pl.line('under', { stroke: 'var(--gold)', 'stroke-dasharray': '4 4' }), eure = S('g', {}, pl.g.over); s.shown.push(() => { eure.innerHTML = ''; SCHPKT.forEach(([v, c]) => S('circle', { cx: pl.X(v), cy: pl.Y(BV(v)), r: 7, fill: c, stroke: '#05070D', 'stroke-width': 1.5 }, eure)); });
         const rd = lcd([{ cap: 'Diese Schachtel' }, { k: 'x', l: 'Höhe x', c: 'c2' }, { k: 'l', l: 'Länge', c: 'c1' }, { k: 'b', l: 'Breite', c: 'c3' }, { k: 'v', l: 'Volumen', c: 'big' }, { k: 'd', l: 'V ′(x)', c: 'c4' }]), say = h('div', { class: 'say' });
         const sX = slider('Schnittlänge ' + M('x'), .3, 10.2, .01, x, v => { x = Math.abs(v - BXM) < .05 ? BXM : v; upd(); }, v => fmt(v, 2) + ' cm');
         function upd() {
@@ -6065,7 +6198,7 @@ station({
 });
 
 /* Anordnung einzelner Schritte */
-Object.assign(SCN, { 'stratos/2': { lay: 'tall' }, 'stratos/3': { lay: 'tall' }, 'zufallsgr/3': { lay: 'duo' }, 'optim/1': { lay: 'row' }, 'potenz/2': { below: .6 }, 'potenz/1': { below: .66 }, 'extrem/2': { below: true }, 'kruemmung/2': { below: true }, 'kruemmung/1': { below: true }, 'schachtel/2': { lay: 'row', below: .62 }, 'extrem/6': { below: .74 }, 'ablfkt/2': { below: .8 }, 'grenzwert/2': { below: .76 }, 'grenzwert/3': { below: .76 }, 'werkstatt/1': { below: .74, all: true }, 'zenon/5': { below: .4, all: true },
+Object.assign(SCN, { 'stratos/1': { lay: 'tall' }, 'schachtel/1': { lay: 'stack', r: .44, k: false }, 'stratos/2': { lay: 'tall' }, 'stratos/3': { lay: 'tall' }, 'zufallsgr/3': { lay: 'duo' }, 'optim/1': { lay: 'row' }, 'potenz/2': { below: .6 }, 'potenz/1': { below: .66 }, 'extrem/2': { below: true }, 'kruemmung/2': { below: true }, 'kruemmung/1': { below: true }, 'schachtel/2': { lay: 'row', below: .62 }, 'extrem/6': { below: .74 }, 'ablfkt/2': { below: .8 }, 'grenzwert/2': { below: .76 }, 'grenzwert/3': { below: .76 }, 'werkstatt/1': { below: .74, all: true }, 'zenon/5': { below: .4, all: true },
   'imag/4': { rechne: true }, 'grenzwert/5': { split: true }, 'stetig/5': { split: true }, 'mikroskop/4': { split: true }, 'regeln/3': { split: true } });
 
 COVER_LATER = [];
@@ -6398,11 +6531,28 @@ mehr('optim', {
     const upd = () => { p1.to(0, h1, x, 0); p2.to(x, 0, D, -h2); nrm.to(x, 7, x, -9); E.at(x, 0); db.at(x, T(x)); const sa = x / Math.hypot(h1, x), sb = (D - x) / Math.hypot(h2, D - x); w1.at(x, 5.4, 'α', -20); w2.at(x, -7.6, 'β', 9); rd.set('a', fmt(T1(x), 2) + ' s'); rd.set('b', fmt(T2(x), 2) + ' s'); rd.set('t', fmt(T(x), 2) + ' s'); rd.set('q', `${fmt(sa / v1, 3)} und ${fmt(sb / v2, 3)}`); };
     const set = v => { const a = x; x = clamp(v, 0, 50); const N = Math.ceil(Math.abs(x - a) * 2); for (let k = 0; k <= N; k++) licht(a + (x - a) * k / Math.max(1, N)); if (Math.abs(x - a) > .8 || Math.floor(x / 3) !== Math.floor(a / 3)) { const l = S('path', { d: `M${A.X(0)} ${A.Y(h1)}L${A.X(a)} ${A.Y(0)}L${A.X(D)} ${A.Y(-h2)}`, fill: 'none', stroke: 'var(--gold)', 'stroke-width': 1.2, opacity: .16 }, alt); while (alt.childElementCount > 16) alt.firstChild.remove(); } ray.setAttribute('opacity', 0); upd(); };
     const urteil = () => { const d = T(x) - T(xb); say.innerHTML = d <= .1 ? `<b>${fmt(T(x), 1)} s, schneller geht es nicht.</b><small>Der gerade Weg hätte ${fmt(T(G), 1)} s gedauert. Das sind fast fünf Sekunden mehr.</small>` : x < xb ? `${fmt(T(x), 1)} s. Da geht noch was. Sie schwimmt noch zu weit.` : `${fmt(T(x), 1)} s. Knapp daneben, jetzt läuft sie etwas zu weit.`; if (d <= .1) { s.done(`<b>Einstieg bei rund ${fmt(x, 0)} m.</b> Im Minimum ist T ′(x) = 0. Ausgerechnet heißt das: sin α : 4 = sin β : 1,6. Schau auf die beiden Zahlen in der Anzeige.`); bR.disabled = false; } };
-    A.drag(p => { if (run) return; set(p.x); say.innerHTML = 'Lass los und schick sie los.'; }, () => { if (!run) urteil(); }); B.drag(p => { if (!run) set(p.x); }, () => { if (!run) urteil(); }); sym(A.svg, d => { if (!run) { set(x + d); urteil(); } }, 'Einstieg, mit den Pfeiltasten verschiebbar');
+    A.drag((p, st) => { if (W.offen()) return W.greif(p.x, st); if (run) return; set(p.x); say.innerHTML = 'Lass los und schick sie los.'; }, () => { if (W.offen()) return W.loslassen(); if (!run) urteil(); }); B.drag(p => { if (!run && !W.offen()) set(p.x); }, () => { if (!run && !W.offen()) urteil(); }); sym(A.svg, d => { if (W.offen()) return W.taste(d); if (!run) { set(x + d); urteil(); } }, 'Einstieg, mit den Pfeiltasten verschiebbar');
     const bL = btn('Losrennen', () => { run = 1; tt = 0; lf.style.display = ''; ray.setAttribute('opacity', 0); }, 'primary'), bR = btn('Und das Licht?', () => { beam = .001; say.innerHTML = '<b>Ein Lichtstrahl nimmt denselben Weg.</b><small>Wäre Licht im Sand 4 und im Wasser 1,6 schnell, würde es genau hier abknicken. Aus Luft kommend knickt Licht im Glas nach derselben Regel ab.</small>'; }); bR.disabled = true; bR.title = 'Zuerst den schnellsten Weg finden';
     s.tick(dt => {
       if (run) { tt += dt * 7; const a = T1(x), b = T2(x); if (tt < a) lf.at(x * tt / a, h1 * (1 - tt / a)); else { const u = Math.min(1, (tt - a) / b); lf.at(x + (D - x) * u, -h2 * u); } rd.set('t', fmtf(Math.min(tt, a + b), 1) + ' s'); if (tt >= a + b) { run = 0; lf.style.display = 'none'; upd(); urteil(); } }
       if (beam) { beam = Math.min(1, beam + dt / 1.1); const k = beam * 2; ray.setAttribute('opacity', 1); ray.setAttribute('d', `M${A.X(0)} ${A.Y(h1)}L${A.X(xb * Math.min(1, k))} ${A.Y(h1 * (1 - Math.min(1, k)))}` + (k > 1 ? `L${A.X(xb + (D - xb) * (k - 1))} ${A.Y(-h2 * (k - 1))}` : '')); if (beam >= 1) beam = 0; }
+    });
+    /* Wette: Jede Reihe schickt eine Läuferin los, der gerade Weg läuft mit */
+    const wl = S('g', {}, A.g.under), wf = S('g', {}, A.g.top), wr = S('g', {}, A.g.top), wp = S('g', {}, B.g.over), uhr = A.text('top', { class: 'lb', 'text-anchor': 'middle', style: 'fill:var(--ink);font-size:24px;font-weight:750' }); let rl = null;
+    const W = s.wette = wette(s, {
+      q: 'Wo soll sie ins Wasser gehen?', sub: 'Im Sand läuft sie 4 m in der Sekunde, im Wasser schafft sie nur 1,6 m. Eine Kollegin nimmt den geraden, gestrichelten Weg.', von: 0, bis: D, fein: .5, nah: 3.5, tipp: 'am Ufer ins Bild tippen', start: 'Losrennen', nochmal: 'Noch ein Rennen', weiter: 'Selber suchen', bleibt: 'Die Punkte unten bleiben stehen.', laeuft: 'Siebenfaches Tempo. Jede Ankunft wird unten als Punkt belichtet.',
+      sag: v => fmt(v, 1) + ' m', wert: T, lies: v => fmt(T(v), 1) + ' s', tausch: true, bei: 'Einstieg bei', gut: 'zuerst da',
+      mal(K, an) { if (an >= 0) { wr.innerHTML = ''; uhr.textContent = ''; } wl.innerHTML = ''; K.forEach((k, i) => { if (k.v != null) S('path', { d: `M${A.X(0)} ${A.Y(h1)}L${A.X(k.v)} ${A.Y(0)}L${A.X(D)} ${A.Y(-h2)}`, fill: 'none', stroke: k.c, 'stroke-width': i === an ? 3.5 : 2.5, opacity: .8, 'stroke-linejoin': 'round' }, wl); }); fahnen(wf, K, an, x => A.X(x), A.Y(0), A.X(64)); },
+      lauf(F, fertig) { altePunkte(wp); wr.innerHTML = ''; rl = { t: 0, fertig, L: [{ v: G, c: '#B9C2CE', z: '' }, ...F].map(k => { const g = S('g', {}, wr); S('circle', { r: 12, fill: k.c, stroke: '#05070D', 'stroke-width': 2 }, g); if (k.z) S('text', { y: 5, 'text-anchor': 'middle', class: 'wtz', text: k.z }, g); return { v: k.v, c: k.c, g }; }) }; },
+      halt() { rl = null; wr.innerHTML = ''; uhr.textContent = ''; },
+      satz(F, b, klasse) { const z = T(b.v) - T(xb), g = `der gerade Weg ${fmt(T(G), 1)} s`, n = z <= .1 ? ' Schneller geht es nicht.' : ` Es geht noch ${fmt(Math.max(.1, z), 1)} s schneller.`; return T(G) < T(b.v) - .05 ? `<b>Diesmal gewinnt der gerade Weg</b> mit ${fmt(T(G), 1)} s.${n}` : klasse && F.length > 1 ? `<b>${b.n} ist zuerst da.</b> Sie braucht ${fmt(T(b.v), 1)} s, ${g}.${n} Erklärt, warum ihr dort ins Wasser gegangen seid.` : `<b>${klasse ? b.n + ' braucht' : 'Du brauchst'} ${fmt(T(b.v), 1)} s,</b> ${g}.${n}`; },
+      fertig(b) { if (T(b.v) - T(xb) <= .1) { s.done(`<b>Einstieg bei rund ${fmt(b.v, 0)} m.</b> Im Minimum ist T ′(x) = 0. Ausgerechnet heißt das: sin α : 4 = sin β : 1,6. Schau auf die beiden Zahlen in der Anzeige.`); bR.disabled = false; } },
+      um(an) { [p1, p2, nrm, E, db, w1, w2, alt, bel].forEach(e => e.style.display = an ? 'none' : ''); [wl, wf, wr].forEach(e => e.style.display = an ? '' : 'none'); uhr.style.display = an ? '' : 'none'; if (!an) { rl = null; altePunkte(wp); } }
+    });
+    s.tick(dt => {
+      if (!rl) return; rl.t += dt * (RM.matches ? 1e4 : 7); const M = Math.max(...rl.L.map(k => T(k.v)));
+      rl.L.forEach(k => { const a = T1(k.v), z = T(k.v), t = Math.min(rl.t, z), x = t < a ? k.v * t / a : k.v + (D - k.v) * (t - a) / (z - a), y = t < a ? h1 * (1 - t / a) : -h2 * (t - a) / (z - a); k.g.setAttribute('transform', `translate(${A.X(x)} ${A.Y(y)})`); if (!k.da && rl.t >= z) { k.da = 1; S('circle', { cx: B.X(k.v), cy: B.Y(z), r: 9, fill: k.c, stroke: '#05070D', 'stroke-width': 2 }, wp); } });
+      uhr.at(33, 9.2, fmtf(Math.min(rl.t, M), 1) + ' s'); if (rl.t >= M) { const f = rl.fertig; rl = null; f(); }
     });
     s.hidden.push(() => { run = 0; lf.style.display = 'none'; });
     el.append(stage(A.svg, B.svg, toolbar(bL, bR), rd, say)); licht(G); upd(); say.innerHTML = 'Gestrichelt der gerade Weg. Zieh den goldenen Punkt am Ufer.';
@@ -6410,7 +6560,7 @@ mehr('optim', {
   ext: [ext('geschichte', 'Das Licht hat es eilig', { when: '1662', html: '<p>Pierre de Fermat behauptete, dass Licht zwischen zwei Punkten den schnellsten Weg nimmt. Damit konnte er das Brechungsgesetz herleiten: Beim Übergang von Luft in Glas oder Wasser verhalten sich die Sinuswerte der beiden Winkel wie die Geschwindigkeiten.</p><p>Fermat hatte dafür schon eine Methode, um Extremstellen zu finden, Jahrzehnte vor Newton und Leibniz.</p>' }),
     ext('trivia', 'Kann ein Hund Analysis?', { html: '<p>Der Mathematiker Tim Pennings warf am Lake Michigan Bälle ins Wasser und maß, wo sein Corgi Elvis vom Laufen ins Schwimmen wechselte. 35 Würfe lang. 2003 erschien der Artikel dazu: „Do Dogs Know Calculus?“ Elvis lag erstaunlich nahe am berechneten besten Einstieg.</p><p>Gerechnet hat er natürlich nicht. Er hat es im Gefühl, so wie du beim Ballfangen.</p>' }),
     ext('trivia', 'Ein Foto läuft durch Glas', { html: '<p>Wenn du ein Foto verschickst, reist es als Licht durch Glasfasern am Meeresgrund. In Glas schafft Licht rund 200 000 km pro Sekunde, für 12 000 km braucht es also etwa 60 Millisekunden.</p><p>In der Faser bleibt es, weil es am Rand immer flach auftrifft: Dort gibt es keinen gebrochenen Strahl mehr, das Licht wird vollständig zurückgeworfen. Dieselbe Regel, die hier den Einstieg bestimmt, hält das Internet zusammen.</p>' })]
-}, 'Schritt 5: Zuerst schätzen lassen, wo jede und jeder ins Wasser ginge. Die Punkte an der Tafel sammeln, dann die Zeiten vergleichen. Die Rechnung T ′(x) = 0 führt mit der Kettenregel auf sin α : v₁ = sin β : v₂.');
+}, 'Schritt 5 beginnt mit einer Wette: Jede Reihe steckt ein Fähnchen ans Ufer und sagt kurz, warum. Nach zwei oder drei Rennen zeigen die Punkte unten schon das Tal der Zeitkurve. Die Rechnung T ′(x) = 0 führt mit der Kettenregel auf sin α : v₁ = sin β : v₂.');
 
 /* ---------- e-Funktion: Koffein ---------- */
 mehr('expln', {
@@ -6677,7 +6827,6 @@ Object.assign(TIPP, {
   'binomial/2': ['25 Personen, jede zehnte ist Linkshänder. Wie wahrscheinlich ist eine Gruppe ganz ohne?', ['rund 7 %', 'rund 25 %', 'rund 50 %'], 0, 'P(X = 0) = 0,9²⁵ ≈ 0,072.'],
   'bewegung/6': ['Die Wegkurve steigt, wird waagrecht und steigt wieder. Was macht das Auto in der Mitte?', ['Es fährt mit gleichem Tempo weiter.', 'Es steht.', 'Es fährt zurück.'], 1, 'Waagrecht heißt Steigung null, also Tempo null.'],
   'extrem/6': ['Du stehst im Dunkeln und spürst die Steigung −0,8. Wohin geht es bergab?', ['nach links', 'nach rechts', 'das kann man nicht wissen'], 1, 'Negative Steigung heißt: Nach rechts wird es niedriger.'],
-  'optim/5': ['Der gerade Weg ist der kürzeste. Ist er auch der schnellste?', ['Ja, immer.', 'Nein, mehr laufen und weniger schwimmen ist besser.', 'Nein, möglichst bald ins Wasser ist besser.'], 1, 'Im Sand ist sie zweieinhalbmal so schnell wie im Wasser.'],
   'expln/5': ['Eine Dose um 17 Uhr, 80 mg Koffein. Wie viel ist um 23 Uhr noch im Körper?', ['fast nichts mehr', 'etwa 10 mg', 'etwa 35 mg'], 2, 'Nach 5 Stunden ist die Hälfte da, nach 6 Stunden noch rund 35 mg.'],
   'zufallsgr/6': ['Du nimmst eine beliebige echte Rechnung. Wie oft beginnt der Betrag mit einer 1?', ['bei etwa 11 %, wie jede andere Ziffer', 'bei etwa 20 %', 'bei etwa 30 %'], 2, 'Die 1 ist mit rund 30 % die häufigste erste Ziffer.'],
   'fundament/5': ['Wie viele gleichmäßig drehende Zeiger braucht man, um einen Stern mit fünf Spitzen erkennbar zu zeichnen?', ['etwa 5', 'etwa 100', 'mehr als 1000'], 0, 'Schon mit einer Handvoll erkennt man ihn. Für scharfe Spitzen braucht es mehr.'],
@@ -6718,6 +6867,17 @@ Object.assign(DEC, {
   H('kette', { t: 'Zahnräder geben ihre Drehung weiter, und jedes Paar hat eine eigene Übersetzung. Funktionen, die ineinanderstecken, verhalten sich genauso.' });
   H('sincos', { t: 'Die Höhe der Gondel folgt einer Sinuskurve. Ihre Ableitung sagt, wie schnell die Gondel gerade steigt. Welche Kurve das ist, tastest du Punkt für Punkt ab.' });
   H('zenon', { t: 'Vor 2500 Jahren hat ein griechischer Philosoph genau das behauptet. Sein Argument klingt wasserdicht, und doch weiß jedes Kind, dass es falsch sein muss. Wo steckt der Fehler?' });
+  H('bewegung', { t: 'Leg dich fest, bevor er fliegt. In Schritt 2 hältst du ihn genau oben an und liest es ab.' });
+  H('extrem', { t: 'Die Landschaft siehst du nicht, du spürst nur den Boden unter den Füßen. Woran merkst du, dass du oben bist? Und kannst du dich dabei täuschen?' });
+  H('kruemmung', { t: 'Stell dir den Graphen als Straße vor, die von links nach rechts läuft. Fahr die erste Kuppe in Gedanken ab: Wohin drehst du?' });
+  H('new', { t: 'Drei Graphen stehen untereinander, eine senkrechte Linie geht durch alle drei. Zieh sie an die besonderen Stellen von f und schau, was darunter passiert.' });
+  H('grenzwert', { t: 'An einer Stelle hat der Graph ein Loch, einsetzen ist dort verboten. Wie könnte man die fehlende Höhe trotzdem herausfinden?' });
+  H('stetig', { t: 'Gilt das auch für den Preis in einer Parkgarage? Oder für das Guthaben auf deinem Handy?' });
+  H('mikroskop', { t: 'Gleich liegt eine Parabel unter dem Mikroskop, hundertfach vergrößert. Was wird von ihrer Krümmung übrig sein? Und ist das bei jeder Kurve so?' });
+  H('expln', { t: 'Bei 2ˣ ist die Steigung überall ein wenig kleiner als der Funktionswert, bei 3ˣ überall ein wenig größer.' });
+  H('pass', { t: 'Prozentangaben auf Verkehrsschildern sind Steigungen. Zeig zuerst mit der flachen Hand, wie steil 100 % sind.' });
+  H('imag', { t: 'Italienische Rechenmeister haben das im 16. Jahrhundert probiert und widerwillig mit Wurzeln aus negativen Zahlen weitergerechnet. Kam dabei nur Unsinn heraus?' });
+  H('potenz', { t: 'Zeichne ein Quadrat mit der Seite x und mach jede Seite ein kleines Stück länger. Wo kommt Fläche dazu?' });
   /* Rechnungen */
   ['sekante/3', 'regeln/3', 'bewegung/3', 'extrem/4', 'schachtel/3', 'optim/2', 'aufstellen/3', 'kette/3', 'erwartung/2'].forEach(k => S(k, { task: RECH }));
   S('sekante/3', { why: 'Die Zahlen legen eine Vermutung nahe: Bei x² ist die Steigung an der Stelle x₀ immer 2x₀. Gilt das wirklich an jeder Stelle? Sechs Zeilen Rechnung beweisen es.' });
@@ -6729,7 +6889,7 @@ Object.assign(DEC, {
   S('einsatz/3', { task: 'Geh die Rechnung durch und löse dann die Aufgabe.' });
   S('streuung/3', { task: 'Geh die Rechnung für Rad A durch und berechne dann σ für Rad B.', why: 'Aus dem Bild wird eine Rechnung, zuerst Schritt für Schritt für Rad A, dann allein für Rad B.' });
   /* Abstimmungen und Denkfallen */
-  ['linfak/4', 'section/3', 'potenz/3', 'stratos/1', 'schachtel/1', 'optim/3', 'bernoulli/1'].forEach(k => S(k, { task: TIPPE }));
+  ['linfak/4', 'section/3', 'potenz/3', 'optim/3', 'bernoulli/1'].forEach(k => S(k, { task: TIPPE }));
   ['sekante/4', 'wende/3', 'sincos/4', 'binomial/4', 'einsatz/6', 'extrem/5'].forEach(k => S(k, { task: FALLE }));
   S('zenon/1', { task: 'Wähle eine Antwort und löse dann auf.', why: 'Zenons Argument ist so gebaut, dass man ihm Satz für Satz zustimmen muss. Bevor du es hörst: Was sagt dein Bauchgefühl?' });
   S('grenzwert/1', { task: 'Rechne zuerst im Heft, leg dich dann fest.' });
@@ -6746,9 +6906,9 @@ Object.assign(DEC, {
   S('section/5', { why: 'Was die Section Control rechnet, ist aus der 6. Klasse bekannt. Jetzt bekommt es seinen festen Platz.' });
   S('pass/2', { why: 'Mit freiem Auge ist das schwer zu sagen. Ein zweites Diagramm macht es leicht, und es ist die erste Ableitungsfunktion, die du selbst erzeugst.' });
   S('potenz/3', { why: 'Einen vierdimensionalen Würfel kann niemand zeichnen. Das Muster lässt sich trotzdem fortsetzen.' });
-  S('stratos/1', { why: 'Die meisten tippen auf „kurz bevor sich der Fallschirm öffnet“. Leg dich fest, bevor du die Kurve siehst.' });
+  S('stratos/1', { why: 'Auf der Karte am Anfang stand, dass noch 25 Kilometer vor ihm lagen. Wie lange war er da schon unterwegs?', task: 'Steck zuerst ein Fähnchen auf die Zeitachse, dann springt er.' });
   S('wende/2', { why: 'Jede dieser Schlagzeilen beschreibt eine Ableitung, ohne das Wort zu verwenden.' });
-  S('schachtel/1', { why: 'Schätz zuerst. Wer möchte, faltet vorher eine echte Schachtel aus Papier.' });
+  S('schachtel/1', { why: 'Wer möchte, faltet vorher eine echte Schachtel aus Papier und füllt sie mit Reis.', task: 'Steck zuerst ein Fähnchen, dann wird gefaltet und gefüllt.' });
   S('expln/2', { why: 'Für eˣ ist die Ableitungsregel die kürzeste überhaupt. Für andere Basen kommt ein Faktor dazu, und den kennst du schon vom Regler: das Verhältnis Steigung : Wert.' });
   S('expln/4', { why: 'Zum Abschluss alles durcheinander: Potenzen, eˣ, aˣ und ln.' });
   /* Tipps und Lösungswege */
@@ -6789,7 +6949,7 @@ Object.assign(DEC, {
   T('bewegung/2', 'Oben steht der Ball still. Such den Zeitpunkt, in dem v(t) = 0 ist.', 'Es ist genau die Mitte der Flugzeit von 4 s.');
   T('bewegung/3', 'Einmal ableiten ergibt die Geschwindigkeit, zweimal die Beschleunigung.');
   T('bewegung/4', 'v < 0 heißt: Er bewegt sich zurück.', 'Haben v und a verschiedene Vorzeichen, wird er langsamer.');
-  T('stratos/1', 'Was muss für die Beschleunigung gelten, damit das Tempo gerade nicht mehr steigt?');
+  T('stratos/1', 'Von 39 auf 25 Kilometer sind es 14 000 m.', 'Ohne Luft wäre s ≈ 5t². Wann sind 14 000 m erreicht?');
   T('stratos/2', 'Der Gipfel der oberen Kurve liegt genau dort, wo die untere durch null geht.', 'Es ist knapp unter einer Minute nach dem Absprung.');
   T('stratos/3', 'Die gestrichelte Linie steht für die Schallgeschwindigkeit. Such den ersten Schnittpunkt.', 'Es passiert, bevor er am schnellsten ist.');
   T('extrem/1', 'Zieh den Punkt, bis die Anzeige f ′(x) auf 0 steht.', 'Unten schneidet die Kurve die x-Achse an genau diesen Stellen.');
@@ -6852,7 +7012,7 @@ Object.assign(MSG, {
   'regeln/3': '<b>f ′(x) = 6x² − 10x + 4.</b> Ganz ohne Grenzwert.',
   'bewegung/3': '<b>Alles ausgerechnet.</b> Höchster Punkt nach 2 s in 20 m Höhe, Landung nach 4 s mit 20 m/s.',
   'bewegung/4': '<b>Zurück und langsamer.</b> Verschiedene Vorzeichen von v und a bedeuten Bremsen.',
-  'stratos/1': '<b>Bei Beschleunigung null.</b> Davor wird er schneller, danach langsamer.',
+  'stratos/1': '<b>Die Kurve hat ihren Gipfel schon nach rund 50 Sekunden.</b> Was in diesem Moment passiert, zeigt der nächste Schritt.',
   'extrem/3': '<b>Stelle −1, Wert ⅔, Punkt (−1 | ⅔).</b>',
   'extrem/4': '<b>H = (−1 | ⅔) und T = (1 | −⅔).</b>',
   'extrem/5': '<b>Falle entschärft.</b> x³ hat bei 0 eine waagrechte Tangente, aber weder Hoch- noch Tiefpunkt.',
@@ -6939,7 +7099,7 @@ Object.assign(MSG, {
     'bewegung/3': [['h:.eqs', 'Aus dem Weg wird durch Ableiten die Geschwindigkeit.'], ['ok:', 'Noch einmal ableiten: Die Beschleunigung ist konstant.'], ['ok:', 'Ganz oben ist v null. Daraus folgt der Zeitpunkt.'], ['ok:', 'Eingesetzt in s ergibt das die Höhe.'], ['p:', 'Wann ist er wieder unten? Die letzte Zeile zeigt es dir.']],
     'bewegung/4': [['h:.tw', 'v sagt, in welche Richtung es geht. Ob gebremst wird, sieht man erst am Vergleich mit a.'], ['h:.exc .q', 'Hier ist v negativ und a positiv.'], ['p:', 'Übersetze zuerst v < 0, dann vergleiche die Vorzeichen.']],
     'bewegung/5': [['h:.def', 'Weg ableiten ergibt Geschwindigkeit, Geschwindigkeit ableiten ergibt Beschleunigung.'], ['p:', 'Bei den Einheiten kommt jedes Mal ein „pro Sekunde“ dazu: m, m/s, m/s².']],
-    'stratos/1': [['h:.predict .q', 'Am schnellsten ist er in dem Moment, nach dem er wieder langsamer wird.'], ['p:', 'Schneller werden heißt positive Beschleunigung, langsamer werden negative.'], ['h:.opts', 'Was liegt genau dazwischen?']],
+    'stratos/1': [['h:.wtt .q', 'Solange die Schwerkraft stärker zieht, als die Luft bremst, wird er schneller.'], ['p:', 'Ganz oben gibt es fast keine Luft. Weiter unten wird sie dichter.'], ['h:.wtl', 'Wann kippt es? Steck dein Fähnchen auf die Zeitachse.']],
     'stratos/2': [['st', 'Links die Höhe, rechts oben das Tempo, rechts unten die Beschleunigung.'], ['b:Fall starten', 'Am Anfang gibt es kaum Luft. Jede Sekunde kommen rund 35 km/h dazu.'], ['h:.lcd', 'Der Luftwiderstand wächst. Erreicht er 100 % des Gewichts, ist die Beschleunigung null.'], ['p:', 'Halte genau dort an.']],
     'stratos/3': [['h:.mf@1', 'Die gestrichelte Linie ist die Schallgeschwindigkeit in dieser Höhe.'], ['r:0=20', 'Nach 20 Sekunden ist er noch darunter.'], ['p:', 'Schieb weiter, bis die Kurve die Linie zum ersten Mal schneidet.']],
     'stratos/4': [['h:.tw', 'Das sind die veröffentlichten Messwerte des Sprungs.'], ['p:', 'Die Kurven in dieser Station sind dagegen gerechnet, mit vereinfachter Luftdichte. Beides darf man nicht verwechseln.'], ['h:.def', 'Unabhängig davon gilt: Am schnellsten ist man, wo die Beschleunigung null ist.']],
@@ -6958,7 +7118,7 @@ Object.assign(MSG, {
     'wende/3': [['h:.felix', 'Hier werden zwei Größen verwechselt.'], ['p:', '100 neue Fälle gestern, 80 heute. Wie hat sich die Gesamtzahl verändert?'], ['pb:Stimmt das', 'Entscheide und löse dann auf.']],
     'werkstatt/1': [['st', 'f, f ′ und f ″ untereinander. Die blauen Linien verbinden gleiche Stellen.'], ['r:2=-4', 'Mit c wird die Kurve steiler nach unten gezogen. Gipfel und Tal rücken auseinander.'], ['r:2=1', 'Jetzt liegt f ′ ganz über der Achse. Was ist mit Gipfel und Tal passiert?'], ['h:.auftr', 'Vier Kurven sind bestellt. Die markierte ist als Nächstes dran.']],
     'werkstatt/2': [['h:.def', 'Fünf Schritte, immer in dieser Reihenfolge.'], ['p:', 'Kandidaten kommen aus f ′ = 0, die Entscheidung aus dem Vorzeichenwechsel oder aus f ″.'], ['p:', 'Und die y-Werte rechnet man immer mit f aus.']],
-    'schachtel/1': [['h:.predict .q', 'Aus einem A4-Blatt wird an jeder Ecke ein Quadrat weggeschnitten und der Rand hochgeklappt.'], ['p:', 'Wenig wegschneiden: großer Boden, aber niedriger Rand. Viel wegschneiden: umgekehrt.'], ['h:.opts', 'Überschlage das Volumen für zwei der Werte im Kopf und wähle dann.']],
+    'schachtel/1': [['h:.wtt .q', 'Aus einem A4-Blatt wird an jeder Ecke ein Quadrat weggeschnitten und der Rand hochgeklappt.'], ['p:', 'Wenig wegschneiden: großer Boden, aber niedriger Rand. Viel wegschneiden: umgekehrt.'], ['h:.wtl', 'Überschlage das Volumen für zwei Schnittlängen im Kopf und steck dann dein Fähnchen.']],
     'schachtel/2': [['b:Falten', 'Aus dem Blatt wird eine Schachtel.'], ['r:0=3', 'Die Schnittlänge ist zugleich die Höhe. Rechts wächst das Volumen mit.'], ['h:.lcd', 'V ′ ist noch positiv, also bringt mehr Wegschneiden noch mehr Volumen.'], ['r:0=6', 'Hier ist man zu weit gegangen: Die Tangente fällt.']],
     'schachtel/3': [['h:.eqs', 'Höhe mal Länge mal Breite, alles mit x ausgedrückt.'], ['ok:', 'Ausmultiplizieren macht das Ableiten leichter.'], ['ok:', 'Ableiten mit der Potenzregel.'], ['p:', 'Null setzen liefert zwei Lösungen. Nur eine passt auf das Blatt.']],
     'schachtel/4': [['h:.def', 'Zielgröße aufschreiben, eine Variable, Definitionsbereich, ableiten, prüfen, antworten.'], ['p:', 'Vergiss den Antwortsatz nicht: Gefragt war eine Schnittlänge, keine Ableitung.']],
@@ -7038,7 +7198,7 @@ function vRender(t, host, o = {}) {
     ans.append(h('p', { class: 'vhint' }, k === 2 ? 'Kreuze die beiden zutreffenden Antworten an.' : 'Kreuze die zutreffende Antwort an.'));
     const bs = t.o.map((x, i) => { const b = h('button', { class: 'vopt', type: 'button', 'aria-pressed': 'false' }, h('span', { class: 'vbox' }), h('span', { class: 'vtx', html: x })); b.onclick = () => { if (box.classList.contains('locked')) return; if (sel.has(i)) sel.delete(i); else { if (k === 1) sel.clear(); sel.add(i); } bs.forEach((y, j) => y.setAttribute('aria-pressed', String(sel.has(j)))); o.onInput && o.onInput(); }; return b; });
     ans.append(h('div', { class: 'vopts' + (t.grid ? ' grid' : '') }, bs));
-    api = { check: () => sel.size === 0 ? null : (sel.size === t.ok.length && t.ok.every(i => sel.has(i))), solve() { sel.clear(); t.ok.forEach(i => sel.add(i)); bs.forEach((y, j) => y.setAttribute('aria-pressed', String(sel.has(j)))); }, mark() { bs.forEach((y, j) => { y.classList.toggle('ok', t.ok.includes(j)); y.classList.toggle('no', sel.has(j) && !t.ok.includes(j)); }); } };
+    api = { werte: () => [...sel], deut: () => t.fehl && sel.size === 1 ? t.fehl[[...sel][0]] || '' : '', check: () => sel.size === 0 ? null : (sel.size === t.ok.length && t.ok.every(i => sel.has(i))), solve() { sel.clear(); t.ok.forEach(i => sel.add(i)); bs.forEach((y, j) => y.setAttribute('aria-pressed', String(sel.has(j)))); }, mark() { bs.forEach((y, j) => { y.classList.toggle('ok', t.ok.includes(j)); y.classList.toggle('no', sel.has(j) && !t.ok.includes(j)); }); } };
   } else if (t.fmt === 'luecke') {
     const ch = t.gaps.map(() => -1), rows = [];
     ans.append(h('div', { class: 'vlsent', html: t.sent.replace(/\{(\d)\}/g, (_, k) => `<span class="vgap" data-k="${k}">${'①②③'[k]}</span>`) }));
@@ -7056,15 +7216,15 @@ function vRender(t, host, o = {}) {
     const ins = t.inputs.map(x => { const i = h('input', { class: 'vin', inputmode: 'decimal', autocomplete: 'off', 'aria-label': strip(x.l || 'Ergebnis') }); i.addEventListener('input', () => o.onInput && o.onInput()); i.addEventListener('keydown', e => { if (e.key === 'Enter' && o.onEnter) o.onEnter(); }); return i; });
     ans.append(h('div', { class: 'vnums' }, t.inputs.map((x, k) => h('label', { class: 'vnl' }, h('span', { html: x.l || '' }), ins[k], x.u ? h('span', { class: 'vu', html: x.u }) : null))), h('p', { class: 'vhint' }, 'Komma oder Punkt, Brüche wie 3/4 sind erlaubt.'));
     const ok = k => { const v = vnum(ins[k].value), a = t.inputs[k]; return isFinite(v) && Math.abs(v - a.a) <= (a.tol ?? 1e-6) + 1e-9; };
-    api = { check: () => ins.some(i => !i.value.trim()) ? null : t.inputs.every((_, k) => ok(k)), solve() { t.inputs.forEach((x, k) => ins[k].value = String(+(+x.a).toFixed(4)).replace('.', ',')); }, mark() { ins.forEach((i, k) => { i.classList.toggle('ok', ok(k)); i.classList.toggle('no', !ok(k)); }); }, deut() { const V = ins.map(i => vnum(i.value)), R = t.inputs.map(x => x.a); return R.length > 1 ? deute(V, R) : deute(V[0], R[0]); } };
+    api = { check: () => ins.some(i => !i.value.trim()) ? null : t.inputs.every((_, k) => ok(k)), solve() { t.inputs.forEach((x, k) => ins[k].value = String(+(+x.a).toFixed(4)).replace('.', ',')); }, mark() { ins.forEach((i, k) => { i.classList.toggle('ok', ok(k)); i.classList.toggle('no', !ok(k)); }); }, werte() { const V = ins.map(i => vnum(i.value)); return V.every(isFinite) ? V : null; }, deut() { const V = ins.map(i => vnum(i.value)), R = t.inputs.map(x => x.a); return R.length > 1 ? deute(V, R) : deute(V[0], R[0]); } };
   } else if (t.fmt === 'grafisch') {
     /* Stellen auf der x-Achse markieren (g.kind 'x') oder einen Punkt setzen (g.kind 'pt') */
     const g = t.g, pl = g.plot(), marks = [], layer = S('g', {}, pl.g.top), snap = v => Math.round(v / g.step) * g.step;
-    const draw = () => { layer.innerHTML = ''; marks.forEach(m => { if (g.kind === 'x') { S('line', { x1: pl.X(m), x2: pl.X(m), y1: pl.Y(pl.y0), y2: pl.Y(pl.y1), stroke: 'var(--gold)', 'stroke-width': 2.5, 'stroke-dasharray': '6 5' }, layer); S('circle', { cx: pl.X(m), cy: pl.Y(0), r: 10, fill: 'var(--gold)', stroke: 'var(--halo)', 'stroke-width': 3 }, layer); } else { S('circle', { cx: pl.X(m[0]), cy: pl.Y(m[1]), r: 11, fill: 'var(--gold)', stroke: 'var(--halo)', 'stroke-width': 3 }, layer); } }); };
+    const draw = () => { layer.innerHTML = ''; if (pl._eb) pl._eb.innerHTML = ''; marks.forEach(m => { if (g.kind === 'x') { S('line', { x1: pl.X(m), x2: pl.X(m), y1: pl.Y(pl.y0), y2: pl.Y(pl.y1), stroke: 'var(--gold)', 'stroke-width': 2.5, 'stroke-dasharray': '6 5' }, layer); S('circle', { cx: pl.X(m), cy: pl.Y(0), r: 10, fill: 'var(--gold)', stroke: 'var(--halo)', 'stroke-width': 3 }, layer); } else { S('circle', { cx: pl.X(m[0]), cy: pl.Y(m[1]), r: 11, fill: 'var(--gold)', stroke: 'var(--halo)', 'stroke-width': 3 }, layer); } }); };
     pl.drag((p, st) => { if (box.classList.contains('locked') || !st) return; if (g.kind === 'x') { const x = snap(p.x), i = marks.findIndex(m => Math.abs(m - x) < 1e-9); if (i >= 0) marks.splice(i, 1); else { marks.push(x); if (marks.length > (g.max || 4)) marks.shift(); } } else { marks.length = 0; marks.push([snap(p.x), snap(p.y)]); } draw(); o.onInput && o.onInput(); });
     ans.append(h('div', { class: 'vfig gr' }, pl.svg), h('p', { class: 'vhint' }, g.kind === 'x' ? 'Tippe auf die Stellen. Noch einmal tippen entfernt eine Markierung.' : 'Tippe in die Ebene, der Punkt rastet ein.'));
     const same = () => g.kind === 'x' ? (marks.length === g.a.length && g.a.every(a => marks.some(m => Math.abs(m - a) < 1e-6))) : (marks.length === 1 && Math.abs(marks[0][0] - g.a[0]) < 1e-6 && Math.abs(marks[0][1] - g.a[1]) < 1e-6);
-    api = { check: () => marks.length === 0 ? null : same(), solve() { marks.length = 0; if (g.kind === 'x') marks.push(...g.a); else marks.push(g.a); draw(); }, mark() { if (!same()) { const L2 = S('g', {}, pl.g.top); (g.kind === 'x' ? g.a.map(a => [a, 0]) : [g.a]).forEach(p => S('circle', { cx: pl.X(p[0]), cy: pl.Y(p[1]), r: 15, fill: 'none', stroke: 'var(--rise)', 'stroke-width': 3.5 }, L2)); } } };
+    api = { pl, werte: () => marks.slice(), check: () => marks.length === 0 ? null : same(), solve() { marks.length = 0; if (g.kind === 'x') marks.push(...g.a); else marks.push(g.a); draw(); }, mark() { if (!same()) { const L2 = S('g', {}, pl.g.top); (g.kind === 'x' ? g.a.map(a => [a, 0]) : [g.a]).forEach(p => S('circle', { cx: pl.X(p[0]), cy: pl.Y(p[1]), r: 15, fill: 'none', stroke: 'var(--rise)', 'stroke-width': 3.5 }, L2)); } } };
   } else if (t.fmt === 'offen') {
     const ta = h('textarea', { class: 'vta', rows: 3, placeholder: 'Deine Antwort in ganzen Sätzen' }); let self = null;
     const mus = h('div', { class: 'vmus', hidden: true }, h('b', {}, 'Musterlösung'), h('div', { html: t.muster }), h('p', { class: 'vhint' }, 'Vergleiche ehrlich: Steht bei dir dasselbe, auch die Einheit?'), h('div', { class: 'vself' }, btn('Stimmt bei mir', () => { self = true; o.onInput && o.onInput(); o.onSelf && o.onSelf(); }, 'ok'), btn('Stimmt nicht', () => { self = false; o.onInput && o.onInput(); o.onSelf && o.onSelf(); }, 'ghost')));
@@ -7084,29 +7244,145 @@ function vSolBox(t) {
 }
 
 /* ---------- Eine Aufgabenkarte mit Prüfen, Tipps, Lösungsweg ---------- */
+/* ---------- Deine Antwort im Bild: Eine falsche Zahl wird gezeichnet, statt nur abgelehnt zu werden. Das Bild zeigt, was sie bewirkt. Die Lösung steht nicht dabei. ----------
+   Jede Aufgabe mit bild(V) liefert { b: Bild, s: Satz }. V sind die eingegebenen Zahlen, bei Ankreuzaufgaben die gewählten Nummern. */
+const VB = (() => {
+  const nah = (a, b, e = .006) => Math.abs(a - b) <= e + Math.abs(b) * .002, D = s => `<b class="dein">${s}</b>`, hoch = (a, b) => a > b ? 'über' : 'unter';
+  const span = (f, a, b) => { let lo = Infinity, hi = -Infinity; for (let i = 0; i <= 80; i++) { const y = f(a + (b - a) * i / 80); if (isFinite(y)) { lo = Math.min(lo, y); hi = Math.max(hi, y); } } return [lo, hi]; };
+  const rand = (lo, hi, min = 2) => { const m = (lo + hi) / 2, r = Math.max(min, hi - lo) * .62; return [m - r, m + r]; };
+  const abl = (f, x) => (f(x + 1e-4) - f(x - 1e-4)) / 2e-4;
+  /* Ausschnitt ohne Zahlen an den Achsen: Ablesen soll man hier nichts */
+  const feld = (x0, x1, y0, y1, H = 300) => { const p = new Plot({ raw: true, W: 560, H, x0, x1, y0, y1, pl: 0, pr: 0, pt: 0, pb: 0 }); if (y0 < 0 && y1 > 0) p.line('grid', { class: 'ax' }).to(x0, 0, x1, 0); if (x0 < 0 && x1 > 0) p.line('grid', { class: 'ax' }).to(0, y0, 0, y1); return p; };
+  const kurve = (p, f, a, b, c = 'var(--dx)') => p.path('curve', { stroke: c, 'stroke-width': 4 }).f(f, a, b), dein = (p, w = 4) => p.line('over', { stroke: 'var(--dy)', 'stroke-width': w });
+  /* eigene Gerade neben der Kurve. o.d: eigenes d, sonst geht sie durch den Punkt */
+  function tang(f, x0, k, ke, o = {}) {
+    const y0 = f(x0), w = o.w || 1.6, frei = o.d != null, ye = frei ? ke * x0 + o.d : y0, xa = Math.max(x0 - w, o.ab ?? -Infinity), [lo, hi] = span(f, xa, x0 + w), sp = Math.max(1.5, hi - lo), weit = Math.abs(ye - y0) > 1.8 * sp, [a, b] = rand(weit ? lo : Math.min(lo, ye), weit ? hi : Math.max(hi, ye), 1.5), p = feld(x0 - w, x0 + w, a, b);
+    kurve(p, f, xa); if (!weit) dein(p).to(x0 - w, ye - ke * w, x0 + w, ye + ke * w); p.dot('top', { r: 9, fill: 'var(--gold)' }).at(x0, y0);
+    const auf = nah(ye, y0), kg = nah(ke, k, .012), G = D('Deine Gerade'), wo = hoch(ye, y0);
+    const neig = ke * k < 0 ? (ke > 0 ? 'steigt, die Kurve fällt hier aber' : 'fällt, die Kurve steigt hier aber') : k && nah(ke, 0) ? 'liegt waagrecht, die Kurve ' + (k > 0 ? 'steigt' : 'fällt') + ' hier aber' : k ? 'schneidet die Kurve, statt sie zu berühren. Sie ist zu ' + (Math.abs(ke) < Math.abs(k) ? 'flach' : 'steil') : 'schneidet die Kurve, statt sie zu berühren';
+    const s = auf && kg ? `Jetzt berührt ${D('deine Gerade')} die Kurve.` : weit ? `${G} läuft so weit ${wo} dem Punkt vorbei, dass sie nicht aufs Bild passt.` : auf ? (frei ? `${G} geht durch den Punkt. Sie ${neig}.` : `${G} ${neig}.`) : kg ? `Die Neigung stimmt. ${G} läuft aber ${wo} dem Punkt vorbei, also liegt es am d.` : `${G} läuft ${wo} dem Punkt vorbei${nah(o.d, y0 - k * x0) ? '. Das d stimmt, die Neigung aber nicht.' : ', und auch die Neigung passt nicht zur Kurve.'}`;
+    return { b: p.svg, s: (o.vor ? o.vor + ' ' : '') + s };
+  }
+  function sek(f, a, b, ke) {
+    const fa = f(a), fb = f(b), ye = fa + ke * (b - a), [lo, hi] = span(f, a - .5, b + .5), sp = Math.max(2, hi - lo), weit = Math.abs(ye - fb) > 1.8 * sp, [u, o] = rand(weit ? lo : Math.min(lo, ye), weit ? hi : Math.max(hi, ye)), p = feld(a - .8, b + .8, u, o), k = (fb - fa) / (b - a);
+    kurve(p, f, a - .6, b + .6); dein(p).to(a, fa, b + .5, fa + ke * (b + .5 - a)); const L = { class: 'lb', style: 'fill:var(--gold)', 'text-anchor': 'middle' }; [[a, fa, 'A'], [b, fb, 'B']].forEach(([x, y, n]) => { p.dot('top', { r: 9, fill: 'var(--gold)' }).at(x, y); p.text('top', L).at(x, y, n, 0, y > (u + o) / 2 ? 34 : -20); });
+    return { b: p.svg, s: nah(ke, k, .012) ? `Jetzt trifft ${D('deine Gerade')} genau B.` : b - a > 1 && nah(ke, fb - fa) ? `Das ist erst der Höhenunterschied von A nach B. ${D('Deine Gerade')} wird damit viel zu steil: Die Breite des Intervalls fehlt noch.` : `${D('Deine Gerade')} startet in A und läuft ${hoch(ye, fb)} B vorbei.` };
+  }
+  /* Taschenlampe: Von der Kurve sieht man nur ein Stück rund um die eigenen Stellen */
+  function licht(f, xs, o = {}) {
+    const w = o.w || .85, a = Math.min(...xs) - Math.max(1.5, w * 1.7), b = Math.max(...xs) + Math.max(1.5, w * 1.7); let lo = Infinity, hi = -Infinity; xs.forEach(x => { const [u, v] = span(f, x - w, x + w); lo = Math.min(lo, u); hi = Math.max(hi, v); }); (o.y || []).forEach(y => { lo = Math.min(lo, y); hi = Math.max(hi, y); }); if (o.achse) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
+    const [u, v] = rand(lo, hi, o.min || 1.5), p = feld(a, b, u, v);
+    xs.forEach(x => { [[150, .035], [105, .05], [64, .08]].forEach(([r, q]) => S('circle', { cx: p.X(x), cy: p.Y(f(x)), r, fill: 'var(--gold)', opacity: q }, p.g.under)); [[1, .22], [.66, .4], [.36, 1]].forEach(([q, d]) => S('path', { d: p.d(f, x - w * q, x + w * q, 80), fill: 'none', stroke: 'var(--dx)', 'stroke-width': 4.5, 'stroke-linecap': 'round', opacity: d }, p.g.curve)); if (o.tan) dein(p, 3.5).to(x - w * .75, f(x) - abl(f, x) * w * .75, x + w * .75, f(x) + abl(f, x) * w * .75); if (o.achse) S('line', { x1: p.X(x), x2: p.X(x), y1: p.Y(0), y2: p.Y(f(x)), stroke: 'var(--dy)', 'stroke-width': 4 }, p.g.over); p.dot('top', { r: 8, fill: 'var(--gold)' }).at(x, f(x)); });
+    return p;
+  }
+  /* Extremstellen: x-Werte prüfen, danach den Funktionswert */
+  function gipfel(f, V, R, namen) {
+    const F = [0, 1].filter(i => i < R.length && !nah(V[i], R[i]));
+    if (R.length === 2 && nah(V[0], R[1]) && nah(V[1], R[0])) return { b: licht(f, V, { tan: true, w: 1 }).svg, s: `Beide Stellen stimmen, nur vertauscht: Bei x = ${vf(V[0])} liegt ein ${namen[1]}, bei x = ${vf(V[1])} ein ${namen[0]}.` };
+    if (!F.length) return { b: licht(f, V.slice(0, R.length), { tan: true, w: 1 }).svg, s: 'Waagrecht. Hier geht es weder hinauf noch hinunter.' };
+    const x = F.map(i => V[i]), geht = v => { const k = abl(f, v); return Math.abs(k) < .02 ? 'liegt die Kurve waagrecht' : k > 0 ? 'geht es noch bergauf' : 'geht es noch bergab'; };
+    return { b: licht(f, x, { tan: true, w: 1 }).svg, s: `Im Dunkeln siehst du nur ein Stück rund um ${x.length > 1 ? 'deine Stellen' : 'deine Stelle'}. ${x.map(v => `Bei ${D('x = ' + vf(v))} ${geht(v)}`).join('. ')}. ${x.every(v => Math.abs(abl(f, v)) < .02) ? '' : 'An einer Extremstelle wäre das rosa Stück waagrecht.'}` };
+  }
+  function scheitel(f, V, xe, c) {
+    if (!nah(V[0], xe)) return gipfel(f, [V[0]], [xe], ['']);
+    if (nah(V[1], c)) return { b: licht(f, [xe], { tan: true }).svg, s: 'Waagrecht, und der Wert passt auch.' };
+    const p = licht(f, [xe], { y: [clamp(V[1], c - 9, c + 9)] }), weit = Math.abs(V[1] - c) > 9; if (!weit) { p.dot('top', { r: 9, fill: 'var(--dy)' }).at(xe, V[1]); S('line', { x1: p.X(xe), x2: p.X(xe), y1: p.Y(c), y2: p.Y(V[1]), stroke: 'var(--dy)', 'stroke-width': 2.5, 'stroke-dasharray': '5 6' }, p.g.over); }
+    return { b: p.svg, s: nah(V[1], 0) ? `Die Stelle stimmt. 0 ist aber f ′(${vf(xe)}). ${D('Dein Punkt')} liegt neben der Kurve: Setz ${vf(xe)} in f ein, nicht in f ′.` : `Die Stelle stimmt. ${D('Dein Punkt')} liegt aber ${hoch(V[1], c)} der Kurve${weit ? ', weit außerhalb des Bildes' : ''}. Setz ${vf(xe)} noch einmal in f ein.` };
+  }
+  function wende(f, V, xw, k) {
+    if (nah(V[0], xw)) return nah(V[1], k, .012) ? { b: tang(f, xw, k, k, { w: 1.4 }).b, s: 'Hier wechselt die Kurve die Seite ihrer Tangente. Genau das ist ein Wendepunkt.' } : tang(f, xw, k, V[1], { vor: 'Die Wendestelle stimmt.', w: 1.4 });
+    const x = V[0], p = licht(f, [x], { tan: true, w: 1 }), l = (abl(f, x + .01) - abl(f, x - .01)) > 0;
+    return { b: p.svg, s: `Bei ${D('x = ' + vf(x))} ist die Kurve noch deutlich ${l ? 'links' : 'rechts'}gekrümmt: Sie bleibt ganz ${l ? 'über' : 'unter'} dem rosa Tangentenstück. An der Wendestelle wechselt sie die Seite.` };
+  }
+  /* Nullstellen: Wie weit ist der Graph an der eigenen Stelle von der Achse entfernt? */
+  function achse(f, V, R) {
+    const F = V.filter(v => !R.some(r => nah(v, r))); if (!F.length) return nah(V[0], R[0]) ? { b: licht(f, V, { achse: true }).svg, s: 'Hier geht der Graph durch die Achse.' } : null;
+    const N = F.filter(v => nah(f(v), 0)), O = F.filter(v => !nah(f(v), 0)); return { b: licht(f, F, { achse: true, min: 4 }).svg, s: O.map(v => `${D('Setz ' + vf(v) + ' ein:')} f(${vf(v)}) = ${vf(f(v))}. `).join('') + (O.length ? 'Bei einer Nullstelle müsste 0 herauskommen, der Graph also auf der Achse liegen.' : '') + N.map(v => ` ${D(vf(v))} ist zwar eine Nullstelle, sie steht aber schon in der Angabe.`).join('') };
+  }
+  /* Extremwertaufgaben: der eigene Wert und seine beiden Nachbarn */
+  function nachbarn(A, x, o) {
+    const s = o.s || 1, e = o.e || '', E = o.E || ''; if (x <= 0 || x >= o.max) return { b: null, s: `Mit x = ${vf(x)}${e} ${o.leer}` }; const st = Math.min(s, x * .5, (o.max - x) * .5), P = [x - st, x, x + st], y = P.map(A), p = feld(x - 2.4 * st, x + 2.4 * st, ...rand(Math.min(...y), Math.max(...y), Math.max(...y) * .012), 260);
+    S('path', { d: p.d(A, x - 1.45 * st, x + 1.45 * st, 80), fill: 'none', stroke: 'var(--dx)', 'stroke-width': 4, opacity: .4 }, p.g.curve); P.forEach((v, i) => { p.dot('top', { r: i === 1 ? 11 : 8, fill: i === 1 ? 'var(--dy)' : 'var(--gold)' }).at(v, y[i]); const q = (A(v + st * .2) - A(v - st * .2)) / Math.max(1e-9, Math.max(...y) - Math.min(...y)), a = q > .12 ? 'end' : q < -.12 ? 'start' : 'middle'; p.text('top', { class: 'lb', style: `fill:var(--${i === 1 ? 'dy' : 'gold'})`, 'text-anchor': a }).at(v, y[i], 'x = ' + vf(v), { end: -15, start: 15, middle: 0 }[a], a === 'middle' ? (p.Y(y[i]) < 60 ? 40 : -22) : -8); });
+    const g = y[0] > y[1] ? 0 : y[2] > y[1] ? 2 : 1;
+    return { b: p.svg, s: g === 1 ? `Links und rechts davon wird es kleiner. ${D('x = ' + vf(x))} ist der Gipfel.` : `Mit ${D('x = ' + vf(x) + e)} sind es ${vf(y[1])}${E}. Mit x = ${vf(P[g])}${e} wären es schon ${vf(y[g])}${E}. Da geht es noch bergauf.` };
+  }
+  function loch(g, a, L, v) {
+    const weit = Math.abs(v - L) > 9, [u, o] = rand(Math.min(g(a - 2.2), g(a + 2.2), weit ? L : v), Math.max(g(a - 2.2), g(a + 2.2), weit ? L : v)), p = feld(a - 2.6, a + 2.6, u, o); kurve(p, g); p.dot('top', { r: 10, fill: 'var(--halo)', stroke: 'var(--dx)', 'stroke-width': 4 }).at(a, L);
+    if (!weit) { S('line', { x1: p.X(a), x2: p.X(a), y1: p.Y(L), y2: p.Y(v), stroke: 'var(--dy)', 'stroke-width': 2.5, 'stroke-dasharray': '5 6' }, p.g.over); p.dot('top', { r: 9, fill: 'var(--dy)' }).at(a, v); }
+    return { b: p.svg, s: nah(v, L) ? `${D('Dein Punkt')} schließt das Loch genau.` : `${D('Dein Punkt')} liegt ${weit ? 'weit ' : ''}${hoch(v, L)} dem Loch${weit ? ', außerhalb des Bildes' : ''}. Gesucht ist die Höhe, auf die der Graph von beiden Seiten zuläuft.` };
+  }
+  function naht(l, r, a, d) {
+    const u = l(a), v = r(a), weit = Math.abs(u - v) > 12, [m, o] = rand(Math.min(...span(l, a - 2, a), weit ? u : Math.min(v, r(a + 2))), Math.max(...span(l, a - 2, a), weit ? u : Math.max(v, r(a + 2)))), p = feld(a - 2.4, a + 2.4, m, o), zu = nah(u, v);
+    kurve(p, l, a - 2.4, a); if (!weit) kurve(p, r, a, a + 2.4, 'var(--dy)'); p.dot('top', { r: 9, fill: zu ? 'var(--gold)' : 'var(--halo)', stroke: 'var(--dx)', 'stroke-width': 4 }).at(a, u); if (!zu && !weit) { S('line', { x1: p.X(a), x2: p.X(a), y1: p.Y(u), y2: p.Y(v), stroke: 'var(--gold)', 'stroke-width': 2.5, 'stroke-dasharray': '5 6' }, p.g.over); p.dot('top', { r: 9, fill: 'var(--dy)' }).at(a, v); }
+    return { b: p.svg, s: zu ? 'Jetzt treffen sich die beiden Teile, der Stift muss nicht springen.' : `Mit d = ${vf(d)} setzt ${D('der rechte Teil')} ${weit ? 'viel ' : ''}zu ${v > u ? 'hoch' : 'tief'} an${weit ? ', er ist nicht einmal im Bild' : ''}. An der Nahtstelle müsste der Stift springen.` };
+  }
+  function steck(g, x0, y0) {
+    const y = g(x0), k = abl(g, x0), du = nah(y, y0, .02), wa = Math.abs(k) < .02, [lo, hi] = span(g, -.6, x0 + .8), [u, o] = rand(Math.max(lo, Math.min(y0, y) - 14), Math.min(hi, Math.max(y0, y) + 14)), lim = rand(Math.min(u, y0), Math.max(o, y0)), p = feld(-1, x0 + 1.2, ...lim);
+    p.line('under', { stroke: 'var(--gold)', 'stroke-width': 4 }).to(x0 - .5, y0, x0 + .5, y0); p.dot('top', { r: 9, fill: 'var(--gold)' }).at(x0, y0); p.path('over', { stroke: 'var(--dy)', 'stroke-width': 4 }).f(g);
+    return { b: p.svg, s: du && wa ? `${D('Dein Graph')} geht waagrecht durch den Punkt.` : du ? `${D('Dein Graph')} geht durch den Punkt, ist dort aber nicht waagrecht. Die Bedingung mit f ′ ist noch nicht erfüllt.` : wa ? `${D('Dein Graph')} ist an der Stelle ${x0} waagrecht, liegt dort aber ${hoch(y, y0)} dem Punkt.` : `${D('Dein Graph')} trifft den goldenen Punkt nicht, und waagrecht ist er an der Stelle ${x0} auch nicht.` };
+  }
+  function zeiger(z, V) {
+    const r = Math.hypot(...z), ph = ((Math.atan2(z[1], z[0]) * 180 / Math.PI) + 360) % 360, re = V[0], pe = V[1], R = Math.max(r, Math.min(Math.abs(re), 2.4 * r)) * 1.25, p = feld(-R * 560 / 300, R * 560 / 300, -R, R), w = pe * Math.PI / 180, rs = clamp(re, 0, 2.4 * r), wok = nah(((pe % 360) + 360) % 360, ph, .6), rok = nah(re, r, .011);
+    dein(p, 5).to(0, 0, rs * Math.cos(w), rs * Math.sin(w)); p.dot('top', { r: 9, fill: 'var(--dy)' }).at(rs * Math.cos(w), rs * Math.sin(w)); p.dot('top', { r: 10, fill: 'none', stroke: 'var(--gold)', 'stroke-width': 4 }).at(...z); p.text('top', { class: 'lb', style: 'fill:var(--gold)', 'text-anchor': 'middle' }).at(z[0], z[1], 'z', z[0] < 0 ? -26 : 26, 6);
+    const q = R * .22; let bo = ''; for (let i = 0; i <= 40; i++) { const t = w * i / 40; bo += (i ? 'L' : 'M') + p.X(q * Math.cos(t)).toFixed(1) + ' ' + p.Y(q * Math.sin(t)).toFixed(1); } S('path', { d: bo, fill: 'none', stroke: 'var(--dy)', 'stroke-width': 2.5, opacity: .7 }, p.g.over);
+    const Z = D('Dein Zeiger'), sum = z[0] && z[1] && nah(re, Math.abs(z[0]) + Math.abs(z[1]), .011);
+    return { b: p.svg, s: wok && rok ? `${Z} endet genau in z.` : wok ? `Die Richtung stimmt. ${sum ? `${Z} ist zu lang. Das wäre der Weg außen herum, zuerst waagrecht und dann senkrecht. Gesucht ist der direkte Weg zu z, denk an Pythagoras.` : `${Z} ist zu ${re < r ? 'kurz' : 'lang'}.`}` : rok ? `Die Länge stimmt. ${Z} zeigt aber in eine andere Richtung als z.` : `${Z} endet neben z, Länge und Richtung passen beide nicht.` };
+  }
+  /* Erwartungswert als Drehpunkt einer Wippe */
+  function wippe(xs, ps, E, v) {
+    const a = Math.min(xs[0], v) - 1.2, b = Math.max(xs[xs.length - 1], v) + 1.2, p = feld(a, b, 0, 1, 300), by = 192, G = S('g', { class: 'brett' }, p.g.top), u = 34, hoehe = 130 / Math.max(...ps), ok = nah(v, E, .012), aus = v < xs[0] - .8 || v > xs[xs.length - 1] + .8, w = ok ? 0 : clamp((E - v) * 6, -10, 10);
+    p.g.grid.innerHTML = ''; xs.forEach((x, i) => S('rect', { x: p.X(x) - u / 2, y: by - ps[i] * hoehe, width: u, height: ps[i] * hoehe, rx: 3, fill: 'var(--dx)', opacity: .85 }, G)); S('rect', { x: p.X(xs[0] - .7), y: by, width: p.X(xs[xs.length - 1] + .7) - p.X(xs[0] - .7), height: 9, rx: 4, fill: 'var(--ink-2)' }, G); xs.forEach(x => S('text', { x: p.X(x), y: by + 32, 'text-anchor': 'middle', class: 'lb', text: vf(x) }, G));
+    S('path', { d: `M${p.X(v)} ${by + 9}l22 62h-44z`, fill: 'var(--dy)' }, p.g.over); G.style.cssText = `transform-box:view-box;transform-origin:${p.X(v)}px ${by + 9}px;transition:transform 1.1s cubic-bezier(.3,1.4,.5,1)`; if (w && !aus) setTimeout(() => G.style.transform = `rotate(${w}deg)`, 500);
+    return { b: p.svg, s: ok ? `${D('Dein Drehpunkt')} hält die Wippe im Gleichgewicht.` : aus ? `${D('Dein Drehpunkt')} steht gar nicht unter dem Brett. Der Erwartungswert liegt immer zwischen dem kleinsten und dem größten Wert.` : `Die Säulen stehen auf einem Brett, ${D('dein Wert')} ist der Drehpunkt. Die Wippe kippt nach ${E > v ? 'rechts' : 'links'}, dort liegt mehr Gewicht.` };
+  }
+  /* zwei Streifen untereinander: oben f, unten der gewählte Graph */
+  function streifen(F, w, p, q, satz) {
+    const P = [F, w].map((f, i) => { const s = feld(-4.5, 4.5, -6, 6, 190); [p, q].forEach(x => s.line('under', { stroke: 'var(--gold)', 'stroke-width': 2.5, 'stroke-dasharray': '6 6' }).to(x, -6, x, 6)); s.path('curve', { stroke: i ? 'var(--dy)' : 'var(--dx)', 'stroke-width': 4 }).f(f); s.text('top', { class: 'lb', style: `fill:var(--${i ? 'dy' : 'dx'})` }).at(-4.5, 6, i ? 'deine Wahl' : 'f', 14, 26); return s.svg; });
+    return { b: h('div', { class: 'vprz' }, P), s: satz };
+  }
+  /* eigene Markierung im Bild der Aufgabe: eine Ebene, die mit der nächsten Markierung wieder verschwindet */
+  const ebene = pl => { pl._eb = pl._eb || S('g', {}, pl.g.over); pl._eb.innerHTML = ''; return pl._eb; };
+  function anStelle(f, m, k, pl) { const G = ebene(pl), s = abl(f, m), y = f(m), d = 1.5 / Math.hypot(1, s * .6); S('line', { x1: pl.X(m - d), x2: pl.X(m + d), y1: pl.Y(y - s * d), y2: pl.Y(y + s * d), stroke: 'var(--dy)', 'stroke-width': 4.5, 'stroke-linecap': 'round' }, G); return { b: null, s: nah(s, k) ? `Hier hat die Tangente genau die Steigung ${vf(k)}.` : `An ${D('deiner Stelle ' + vf(m))} hat die Tangente die Steigung ${vf(s)}. Gesucht ist ${vf(k)}.` }; }
+  function wechsel(fp, M, R, pl) {
+    const G = ebene(pl), F = M.filter(m => !R.some(r => nah(m, r))), z = v => Math.abs(v) < 1e-9 ? '0' : v > 0 ? '+' : '−'; M.forEach(m => [-1, 1].forEach(q => S('text', { x: pl.X(m) + q * 20, y: pl.Y(0) - 16, 'text-anchor': 'middle', style: 'font-size:22px;font-weight:800;fill:var(--dy)', text: z(fp(m + q * .3)) }, G)));
+    return { b: null, s: F.length ? F.slice(0, 2).map(m => Math.abs(fp(m)) < 1e-9 ? `Bei ${D(vf(m))} berührt f ′ die Achse nur. Links und rechts davon steht dasselbe Vorzeichen, f ${fp(m + .3) > 0 ? 'steigt' : 'fällt'} also einfach weiter.` : `Bei ${D(vf(m))} ist f ′ nicht null. f ${fp(m) > 0 ? 'steigt' : 'fällt'} dort.`).join(' ') : M.length < R.length ? 'Das passt: Hier wechselt f ′ das Vorzeichen. Es gibt aber noch eine zweite solche Stelle.' : 'Hier wechselt f ′ das Vorzeichen.' };
+  }
+  const el = r => r && (r.b || r.s) && h('figure', { class: 'vpr' + (r.b ? '' : ' nur') }, r.b ? h('div', { class: 'vprb dark' }, r.b) : null, h('figcaption', { html: r.s }));
+  return { nah, D, tang, sek, licht, gipfel, scheitel, wende, achse, nachbarn, loch, naht, steck, zeiger, wippe, streifen, anStelle, wechsel, el };
+})();
+/* Gemischte Runden: Das Thema ist unbelichtet und entwickelt sich erst nach der Antwort (28.12.2026) */
+function themaSpaeter(ty, frueh) {
+  const L = typeof VLEARN !== 'undefined' && VLEARN[String(ty.id).split('#')[0]], bild = h('div', { class: 'ent-b' }, h('span', { class: 'ent-v' }, 'Thema noch unbelichtet'), h('b', { class: 'ent-h', 'aria-hidden': 'true' }, ty.title));
+  const b = h('button', { type: 'button', class: 'ent-k', onclick: () => { auf(); frueh && frueh(); } }, 'Gleich entwickeln, zählt als Tipp'), e = h('div', { class: 'ent' }, bild, b);
+  function auf() { if (e.classList.contains('entw')) return; e.classList.add('entw'); bild.lastChild.removeAttribute('aria-hidden'); bild.firstChild.setAttribute('aria-hidden', 'true'); b.remove(); if (L) setTimeout(() => e.append(h('a', { class: 'btn ghost', href: '#' + L }, 'Zur Station')), 1300); }
+  return { el: e, auf };
+}
 function vCard(ty, host, o = {}) {
-  let t = ty.gen(), help = 0, tries = 0, done = false, api;
-  const card = h('article', { class: 'vcard' }), meta = h('div', { class: 'vmeta' }), body = h('div', { class: 'vbody' }), fb = h('div', { class: 'vfb', hidden: true }), tipb = h('div', { class: 'vtips' }), solb = h('div'), lk = h('div');
+  let spaet = null, t = ty.gen(), help = 0, tries = 0, done = false, api;
+  const card = h('article', { class: 'vcard' }), meta = h('div', { class: 'vmeta' }), body = h('div', { class: 'vbody' }), fb = h('div', { class: 'vfb', hidden: true }), tipb = h('div', { class: 'vtips' }), bildb = h('div'), solb = h('div'), lk = h('div');
+  const zeigBild = () => { const V = t.bild && api.werte && api.werte(); let r = null; if (V && V.length) try { r = VB.el(t.bild(V, api.pl)); } catch (e) { console.error(ty.id, e); } bildb.replaceChildren(...(r ? [r] : [])); return !!r; };
   const chk = btn('Prüfen', () => check(), 'primary'), tip = btn('Tipp', () => giveTip(), 'ghost'), sol = btn('Lösungsweg', () => showSol(), 'ghost'), more = btn('Noch so eine', () => fresh(), 'ghost');
   const bar = h('div', { class: 'vrow vbar' }, chk, tip, sol, h('span', { class: 'vsp' }), more);
   const build = () => {
-    meta.innerHTML = ''; meta.append(h('span', { class: 'vchip f' }, VFMT(t)), h('span', { class: 'vchip l' + ty.lvl }, VLVL[ty.lvl]), h('span', { class: 'vchip t' }, ty.title), h('span', { class: 'vmil' }, '+' + VMIL[ty.lvl] + ' ' + 'Lux'));
-    body.innerHTML = ''; tipb.innerHTML = ''; solb.innerHTML = ''; lk.innerHTML = ''; fb.hidden = true; card.classList.remove('ok', 'no'); help = 0; tries = 0; done = false; more.textContent = 'Noch so eine'; more.className = 'btn ghost'; chk.disabled = true; tip.disabled = !(t.tips && t.tips.length); sol.disabled = false;
+    meta.innerHTML = ''; meta.append(h('span', { class: 'vchip f' }, VFMT(t)), h('span', { class: 'vchip l' + ty.lvl }, VLVL[ty.lvl]), ...(o.spaeter ? [] : [h('span', { class: 'vchip t' }, ty.title)]), h('span', { class: 'vmil' }, '+' + VMIL[ty.lvl] + ' ' + 'Lux'));
+    if (o.spaeter) { spaet && spaet.el.remove(); spaet = themaSpaeter(ty, () => { help++; }); body.before(spaet.el); }
+    body.innerHTML = ''; tipb.innerHTML = ''; bildb.innerHTML = ''; solb.innerHTML = ''; lk.innerHTML = ''; fb.hidden = true; card.classList.remove('ok', 'no'); help = 0; tries = 0; done = false; more.textContent = 'Noch so eine'; more.className = 'btn ghost'; chk.disabled = true; tip.disabled = !(t.tips && t.tips.length); sol.disabled = false;
     api = vRender(t, body, { onInput: () => { chk.disabled = false; }, onEnter: () => check(), onSelf: () => check() });
   };
   const giveTip = () => { if (!t.tips || help >= t.tips.length) return; tipb.append(h('div', { class: 'vtip' }, h('b', {}, `Tipp ${help + 1}`), h('span', { html: t.tips[help] }))); help++; if (help >= t.tips.length) tip.disabled = true; };
-  const showSol = () => { if (solb.firstChild) return; solb.append(vSolBox(t)); if (!done) { done = true; body.querySelector('.vt').classList.add('locked'); api.solve(); api.mark && api.mark(); vRecord(ty, true, 'sol'); fb.hidden = false; fb.className = 'vfb info'; fb.innerHTML = 'Mit Lösungsweg geht es weiter, Lux gibt es dafür keine. Jetzt du: Die nächste Aufgabe ist gleich gebaut, nur mit anderen Zahlen.'; if (!more.hidden) { more.textContent = 'Jetzt du: andere Zahlen'; more.className = 'btn primary'; } o.onDone && o.onDone(false); } sol.disabled = true; chk.disabled = true; learn(); };
+  const showSol = () => { if (solb.firstChild) return; solb.append(vSolBox(t)); if (!done) { done = true; body.querySelector('.vt').classList.add('locked'); api.solve(); api.mark && api.mark(); spaet && spaet.auf(); if (bildb.firstChild) zeigBild(); vRecord(ty, true, 'sol'); fb.hidden = false; fb.className = 'vfb info'; fb.innerHTML = 'Mit Lösungsweg geht es weiter, Lux gibt es dafür keine. Jetzt du: Die nächste Aufgabe ist gleich gebaut, nur mit anderen Zahlen.'; if (!more.hidden) { more.textContent = 'Jetzt du: andere Zahlen'; more.className = 'btn primary'; } o.onDone && o.onDone(false); } sol.disabled = true; chk.disabled = true; learn(); };
   const check = () => {
     if (done) return; const r = api.check(); if (r === null) { fb.hidden = false; fb.className = 'vfb info'; fb.textContent = 'Zuerst eine Antwort geben.'; return; } if (r === 'self') { fb.hidden = false; fb.className = 'vfb info'; fb.textContent = 'Vergleiche mit der Musterlösung und entscheide selbst.'; return; }
     tries++;
-    if (r) { done = true; body.querySelector('.vt').classList.add('locked'); api.mark && api.mark(); const g = vRecord(ty, true, help || tries > 1); card.classList.add('ok'); fb.hidden = false; fb.className = 'vfb ok'; fb.innerHTML = `<b>${pick(['Richtig.', 'Stimmt.', 'Genau so.', 'Sauber gelöst.'])}</b> ${g ? `+${g} Lux` : ''}` + (t.why ? `<small>${t.why}</small>` : ''); chk.disabled = true; vTop(); o.onDone && o.onDone(true); }
-    else { if (tries === 1) vRecord(ty, false); card.classList.add('no'); setTimeout(() => card.classList.remove('no'), 600); fb.hidden = false; fb.className = 'vfb no'; if (tries === 1 && !help) giveTip(); const dt = api.deut ? api.deut() : ''; fb.innerHTML = tries === 1 ? '<b>Noch nicht.</b> ' + (dt || 'Ein Hinweis steht jetzt dabei.') + ' Versuch es noch einmal.' : '<b>Leider wieder nicht.</b> ' + (dt ? dt + ' ' : '') + 'Der Lösungsweg zeigt, wo es hakt.'; if (tries > 1) learn(); vTop(); }
+    if (r || tries > 1) spaet && spaet.auf();
+    if (r) { if (bildb.firstChild) zeigBild(); done = true; body.querySelector('.vt').classList.add('locked'); api.mark && api.mark(); const g = vRecord(ty, true, help || tries > 1); card.classList.add('ok'); fb.hidden = false; fb.className = 'vfb ok'; fb.innerHTML = `<b>${pick(['Richtig.', 'Stimmt.', 'Genau so.', 'Sauber gelöst.'])}</b> ${g ? `+${g} Lux` : ''}` + (t.why ? `<small>${t.why}</small>` : ''); chk.disabled = true; vTop(); o.onDone && o.onDone(true); }
+    else { if (tries === 1) vRecord(ty, false); card.classList.add('no'); setTimeout(() => card.classList.remove('no'), 600); fb.hidden = false; fb.className = 'vfb no'; const dt = api.deut ? api.deut() : '', mb = zeigBild(); if (tries === 1 && !help && !mb) giveTip(); fb.innerHTML = tries === 1 ? '<b>Noch nicht.</b> ' + (dt || (mb ? '' : 'Ein Hinweis steht jetzt dabei.')) + ' Versuch es noch einmal.' : '<b>Leider wieder nicht.</b> ' + (dt ? dt + ' ' : '') + 'Der Lösungsweg zeigt, wo es hakt.'; if (tries > 1) learn(); vTop(); }
   };
   /* führt genau zu dem Schritt, der diese Aufgabenart erklärt */
   const learn = () => { const L = typeof VLEARN !== 'undefined' && VLEARN[String(ty.id).split('#')[0]]; if (!L || lk.firstChild) return; const [sid, n] = L.split('/'), d = ST.find(x => x.id === sid); if (d) lk.append(h('a', { class: 'vlk', href: '#' + L }, 'Erklär mir das: ', h('b', {}, `${d.short}, Schritt ${n}`), h('span', { html: ARROW }))); };
   const fresh = () => { t = ty.gen(); build(); o.onFresh && o.onFresh(); };
   if (String(ty.id).includes('#')) more.hidden = true;
-  card.append(meta, body, tipb, bar, fb, lk, solb); host.append(card); build();
+  card.append(meta, body, tipb, bar, fb, bildb, lk, solb); host.append(card); build();
   return { card, fresh };
 }
 
@@ -7168,7 +7444,7 @@ function vTrain(key) {
   const u = vukOf(key), P = vShell('Training', `<a href="#via">Dunkelkammer</a> · Training${u ? ' · ' + u.short : ''}`); vRail(u ? 'via/u/' + key : 'via');
   const ts = pool(); if (!ts.length) { P.append(h('p', {}, 'Im eingestellten Stoff gibt es keine Aufgaben.')); return; }
   let streak = 0; const st = h('div', { class: 'vstreak' }), host = h('div'), nx = h('div', { class: 'vrow vnext' });
-  const one = () => { host.innerHTML = ''; nx.innerHTML = ''; const ty = pick(ts); vCard(ty, host, { onDone: ok => { streak = ok ? streak + 1 : 0; st.innerHTML = `Richtig in Folge: <b>${streak}</b>${streak >= 5 ? ' · Veni, vidi, vici.' : ''}`; nx.append(btn('Nächste Aufgabe', one, 'primary big')); } }); };
+  const one = () => { host.innerHTML = ''; nx.innerHTML = ''; const ty = pick(ts); vCard(ty, host, { spaeter: !u, onDone: ok => { streak = ok ? streak + 1 : 0; st.innerHTML = `Richtig in Folge: <b>${streak}</b>${streak >= 5 ? ' · Veni, vidi, vici.' : ''}`; nx.append(btn('Nächste Aufgabe', one, 'primary big')); } }); };
   P.append(h('div', { class: 'vehead' }, h('h1', {}, u ? 'Training: ' + u.short : key.startsWith('v-') && viaOf(key.slice(2)) ? 'Training: ' + viaOf(key.slice(2)).name : 'Gemischtes Training'), st), host, nx); st.innerHTML = 'Richtig in Folge: <b>0</b>'; one();
 }
 function vBau() {
@@ -7243,6 +7519,7 @@ function vExam(ukIds, cfg) {
   let gone = false;
   const submit = () => { if (gone) return; gone = true; clearInterval(iv); sub.remove(); timer.innerHTML = '<b>Abgegeben.</b>'; let got = 0, max = 0; const per = {};
     items.forEach(it => { const r = it.a.check(), ok = r === true; max += it.pts; if (ok) got += it.pts; const k = it.ty.uk; per[k] = per[k] || [0, 0]; per[k][1]++; if (ok) per[k][0]++; it.w.classList.add(ok ? 'ok' : 'no'); const ve = it.w.querySelector('.vt'); ve && ve.classList.add('locked'); it.a.mark && it.a.mark();
+      if (!ok && it.t.bild && it.a.werte) { const V = it.a.werte(); if (V && V.length) try { const r = VB.el(it.t.bild(V, it.a.pl)); r && it.w.append(r); } catch (e) { console.error(e); } }
       if (!ok) { const sb = h('div', { class: 'vexsol' }); sb.append(btn(r === 'self' || it.t.fmt === 'offen' ? 'Musterlösung und Lösungsweg' : 'Lösungsweg ansehen', () => { sb.innerHTML = ''; sb.append(vSolBox(it.t)); }, 'ghost')); it.w.append(sb); }
       if (!it.ty.id.includes('#') && VTY[it.ty.id] && VTY[it.ty.id].fmt !== 'teil2') vRecord(VTY[it.ty.id], ok, ok ? false : true); });
     const pct = Math.round(100 * got / max), res = h('div', { class: 'vres' }, h('div', { class: 'vresh' }, h('b', {}, `${got} von ${max} Punkten`), h('span', {}, `${pct} %`)), h('p', {}, pct >= 88 ? 'Summa cum laude. Das sitzt.' : pct >= 75 ? 'Magna cum laude. Ein paar Kleinigkeiten, siehe unten.' : pct >= 50 ? 'Bestanden, aber noch nicht überall scharf. Die Auswertung zeigt, wo.' : 'Noch nicht. Die Auswertung zeigt, welche Themen zuerst dran sind.'),
@@ -7341,7 +7618,7 @@ vty('g2a', { uk: 'g2', lvl: 1, fmt: 'num', title: 'Nullstellen ablesen', gen() {
     sol: [['Jede Klammer null setzen', rs.map(r => `${vx(r)} = 0 ⟹ x = ${vf(r)}`).join(', ')], [`x₁ = ${vf(s[0])}, x₂ = ${vf(s[1])}, x₃ = ${vf(s[2])}`, '']] }; } });
 vty('g2b', { uk: 'g2', lvl: 2, fmt: 'num', title: 'Ganz zerlegen', gen() {
   const rs = vdistinct(3, -5, 5, [0]), f = vroots(rs), g = rs[0], other = rs.slice(1).sort((a, b) => a - b), q = vroots(other);
-  return { fmt: 'num', q: `${vfp(f)} hat die Nullstelle ${vf(g)}. Bestimme die beiden anderen (kleinere zuerst).`, inputs: other.map((v, i) => ({ l: `x${'₂₃'[i]} =`, a: v })),
+  return { bild: V => VB.achse(x => peval(f, x), V, other), fmt: 'num', q: `${vfp(f)} hat die Nullstelle ${vf(g)}. Bestimme die beiden anderen (kleinere zuerst).`, inputs: other.map((v, i) => ({ l: `x${'₂₃'[i]} =`, a: v })),
     tips: [`Dividiere f(x) durch ${vx(g)}.`, `Übrig bleibt ${pstr(q)}. Diese quadratische Gleichung lösen.`],
     sol: [[`(${pstr(f)}) : ${vx(g)} = ${pstr(q)}`, 'Polynomdivision, Rest 0'], [`${pstr(q)} = 0`, 'kleine Lösungsformel'], [`x = ${vf(other[0])} oder x = ${vf(other[1])}`, `f(x) = ${rs.map(vx).join(' · ')}`]] }; } });
 vty('g2c', { uk: 'g2', lvl: 3, fmt: 'mc', title: 'Aussagen über Nullstellen', gen() {
@@ -7380,7 +7657,7 @@ vty('g4a', { uk: 'g4', lvl: 1, fmt: 'grafisch', title: 'In die Ebene eintragen',
     tips: ['Der Realteil sagt, wie weit nach rechts oder links.', 'Der Imaginärteil sagt, wie weit nach oben oder unten.'], sol: [[`Realteil ${vf(z[0])}, Imaginärteil ${vf(z[1])}`, ''], [`Punkt (${vf(z[0])} | ${vf(z[1])})`, '']] }; } });
 vty('g4b', { uk: 'g4', lvl: 2, fmt: 'num', title: 'Betrag und Winkel', gen() {
   const A = [[0, 1, 0], [45, 1, 1], [90, 0, 1], [135, -1, 1], [180, -1, 0], [225, -1, -1], [270, 0, -1], [315, 1, -1]], [phi, a, b] = pick(A), k = rint(1, 4), z = [a * k, b * k], r = Math.hypot(...z);
-  return { fmt: 'num', q: `Gib Betrag und Winkel von z = ${cfmt(z)} an (Winkel zwischen 0° und 360°).`, inputs: [{ l: '|z| ≈', a: r, tol: .01 }, { l: 'φ =', a: phi, tol: .5, u: '°' }],
+  return { bild: V => VB.zeiger(z, V), fmt: 'num', q: `Gib Betrag und Winkel von z = ${cfmt(z)} an (Winkel zwischen 0° und 360°).`, inputs: [{ l: '|z| ≈', a: r, tol: .01 }, { l: 'φ =', a: phi, tol: .5, u: '°' }],
     tips: ['|a + bi| = √(a² + b²)', 'Zeichne z ein und lies den Winkel von der positiven reellen Achse aus gegen den Uhrzeigersinn ab.'],
     sol: [[`|z| = √(${vpar(z[0])}² + ${vpar(z[1])}²) = ${vf(r, 3)}`, ''], [`z liegt ${['auf der positiven reellen Achse', 'auf der Winkelhalbierenden im 1. Quadranten', 'auf der positiven imaginären Achse', 'auf der Winkelhalbierenden im 2. Quadranten', 'auf der negativen reellen Achse', 'auf der Winkelhalbierenden im 3. Quadranten', 'auf der negativen imaginären Achse', 'auf der Winkelhalbierenden im 4. Quadranten'][phi / 45]}`, `φ = ${phi}°`]] }; } });
 vty('g4c', { uk: 'g4', lvl: 2, fmt: 'mc', title: 'Multiplizieren als Drehung', gen() {
@@ -7407,7 +7684,7 @@ vty('g5c', { uk: 'g5', lvl: 1, fmt: 'num', title: 'Wie viele Lösungen?', gen() 
 /* ================= Film 2 ================= */
 vty('d1a', { uk: 'd1', lvl: 1, fmt: 'num', title: 'Mittlere Änderungsrate', gen() {
   const cs = [pick([1, -1, 2, 0.5]), vint(-4, 4), vint(-5, 5)], a = vint(-3, 2), b = a + rint(1, 4), fa = peval(cs, a), fb = peval(cs, b), r = (fb - fa) / (b - a);
-  return { fmt: 'num', q: `${vfp(cs)}. Berechne die mittlere Änderungsrate von f im Intervall [${vf(a)}; ${vf(b)}].`, inputs: [{ l: 'Rate =', a: r, tol: .001 }],
+  return { bild: ([k]) => VB.sek(x => peval(cs, x), a, b, k), fmt: 'num', q: `${vfp(cs)}. Berechne die mittlere Änderungsrate von f im Intervall [${vf(a)}; ${vf(b)}].`, inputs: [{ l: 'Rate =', a: r, tol: .001 }],
     tips: ['Mittlere Änderungsrate = (f(b) − f(a)) / (b − a)', `f(${vf(a)}) = ${vf(fa)}, f(${vf(b)}) = ${vf(fb)}`],
     sol: [[`f(${vf(b)}) = ${vf(fb)}, f(${vf(a)}) = ${vf(fa)}`, ''], [`(${vf(fb)} − ${vpar(fa)}) / (${vf(b)} − ${vpar(a)}) = ${vf(fb - fa)} / ${vf(b - a)}`, ''], [`= ${vf(r, 3)}`, 'Steigung der Sekante']] }; } });
 vty('d1b', { uk: 'd1', lvl: 2, fmt: 'num', title: 'Vom Differenzen- zum Differentialquotienten', gen() {
@@ -7430,13 +7707,13 @@ vty('d1d', { uk: 'd1', lvl: 3, fmt: 'luecke', title: 'Drei Ausdrücke unterschei
     sol: [['(f(b) − f(a)) / (b − a): mittlere Änderungsrate, Steigung der Sekante', ''], ['f(b) − f(a): absolute Änderung', ''], ['f ′(b): momentane Änderungsrate, Steigung der Tangente', '']] }; } });
 vty('d2a', { uk: 'd2', lvl: 1, fmt: 'num', title: 'Ableiten und einsetzen', gen() {
   const cs = [vint(-3, 3, [0]), vint(-5, 5), vint(-6, 6), vint(-9, 9)], d = [3 * cs[0], 2 * cs[1], cs[2]], x0 = vint(-3, 3);
-  return { fmt: 'num', q: `${vfp(cs)}. Berechne f ′(${vf(x0)}).`, inputs: [{ l: `f ′(${vf(x0)}) =`, a: peval(d, x0) }],
+  return { bild: ([k]) => VB.tang(x => peval(cs, x), x0, peval(d, x0), k, { vor: VB.nah(k, peval(cs, x0)) && !VB.nah(k, peval(d, x0)) ? `Das ist f(${vf(x0)}), also die Höhe. Gefragt ist die Steigung.` : '' }), fmt: 'num', q: `${vfp(cs)}. Berechne f ′(${vf(x0)}).`, inputs: [{ l: `f ′(${vf(x0)}) =`, a: peval(d, x0) }],
     tips: ['Potenzregel: (xⁿ)′ = n · xⁿ⁻¹, der Faktor bleibt stehen, die Konstante fällt weg.', `f ′(x) = ${pstr(d)}`],
     sol: [[`f ′(x) = ${pstr(d)}`, 'Summand für Summand'], [`f ′(${vf(x0)}) = ${vf(d[0])} · ${vpar(x0)}² ${vs(d[1])} · ${vpar(x0)} ${vs(d[2])} = ${vf(peval(d, x0))}`, '']] }; } });
 vty('d2b', { uk: 'd2', lvl: 2, fmt: 'mc', title: 'Die richtige Ableitung', gen() {
   const cs = [vint(-4, 4, [0]), vint(-5, 5, [0]), vint(-6, 6, [0]), vint(-9, 9, [0])], d = [3 * cs[0], 2 * cs[1], cs[2]];
   const m = vsh(pstr(d), [pstr([3 * cs[0], 2 * cs[1], cs[2] + cs[3]]), pstr([cs[0], cs[1], cs[2]]), pstr([3 * cs[0], 2 * cs[1], cs[2], 0]), pstr([3 * cs[0], 2 * cs[1], 0]), pstr([3 * cs[0], cs[1], cs[2]]), pstr([2 * cs[0], cs[1], 0])]);
-  return { fmt: 'mc', k: 1, q: `Welche Funktion ist die Ableitung von ${vfp(cs)}?`, o: m.o.map(x => 'f ′(x) = ' + x), ok: m.ok, tips: ['Jede Hochzahl wandert als Faktor nach vorn und wird um 1 kleiner.', 'Die Konstante ' + vf(cs[3]) + ' fällt weg, der Summand mit x wird zur Zahl.'],
+  return { fehl: m.o.map(x => ([[[3 * cs[0], 2 * cs[1], cs[2] + cs[3]], 'Hier ist die Konstante noch dabei. Beim Ableiten fällt sie weg.'], [[cs[0], cs[1], cs[2]], 'Die Hochzahlen sind kleiner geworden, aber keine ist als Faktor nach vorn gewandert.'], [[3 * cs[0], 2 * cs[1], cs[2], 0], 'Die Faktoren stimmen, die Hochzahlen sind aber noch die alten.'], [[3 * cs[0], 2 * cs[1], 0], 'Der Summand mit x ist verschwunden. Seine Ableitung ist eine Zahl.'], [[3 * cs[0], cs[1], cs[2]], 'Beim quadratischen Summanden fehlt der Faktor 2.'], [[2 * cs[0], cs[1], 0], 'Nach vorn wandert die alte Hochzahl, bei x³ also die 3.']].find(z => pstr(z[0]) === x) || [])[1] || ''), fmt: 'mc', k: 1, q: `Welche Funktion ist die Ableitung von ${vfp(cs)}?`, o: m.o.map(x => 'f ′(x) = ' + x), ok: m.ok, tips: ['Jede Hochzahl wandert als Faktor nach vorn und wird um 1 kleiner.', 'Die Konstante ' + vf(cs[3]) + ' fällt weg, der Summand mit x wird zur Zahl.'],
     sol: [[`(${pstr([cs[0], 0, 0, 0])})′ = ${pstr([3 * cs[0], 0, 0])}`, ''], [`(${pstr([cs[1], 0, 0])})′ = ${pstr([2 * cs[1], 0])}`, ''], [`(${pstr([cs[2], 0])})′ = ${vf(cs[2])}, (${vf(cs[3])})′ = 0`, ''], [`f ′(x) = ${pstr(d)}`, '']] }; } });
 vty('d2c', { uk: 'd2', lvl: 3, fmt: 'zuord', title: 'Funktion und Ableitung', gen() {
   const mk = () => { const c = [vint(-3, 3, [0]), vint(-4, 4), vint(-5, 5)]; return [pstr(c), pstr([2 * c[0], c[1]])]; };
@@ -7448,18 +7725,18 @@ vty('d2c', { uk: 'd2', lvl: 3, fmt: 'zuord', title: 'Funktion und Ableitung', ge
     tips: ['(a · x²)′ = 2a · x, (b · x)′ = b, Konstanten fallen weg.'], sol: [[`(${A[0]})′ = ${A[1]}`, ''], [`(${B[0]})′ = ${B[1]}`, '']] }; } });
 vty('d3a', { uk: 'd3', lvl: 2, fmt: 'num', title: 'Tangentengleichung', gen() {
   const cs = [pick([1, -1, 2, 0.5, -0.5]), vint(-4, 4), vint(-4, 4)], x0 = vint(-3, 3), y0 = peval(cs, x0), k = 2 * cs[0] * x0 + cs[1], d = y0 - k * x0;
-  return { fmt: 'num', q: `${vfp(cs)}. Gib die Gleichung der Tangente an der Stelle x₀ = ${vf(x0)} in der Form t(x) = k · x + d an.`, inputs: [{ l: 'k =', a: k, tol: .001 }, { l: 'd =', a: d, tol: .001 }],
+  return { bild: ([u, v]) => VB.tang(x => peval(cs, x), x0, k, u, { d: v }), fmt: 'num', q: `${vfp(cs)}. Gib die Gleichung der Tangente an der Stelle x₀ = ${vf(x0)} in der Form t(x) = k · x + d an.`, inputs: [{ l: 'k =', a: k, tol: .001 }, { l: 'd =', a: d, tol: .001 }],
     tips: [`Steigung: k = f ′(${vf(x0)}). Berührpunkt: (${vf(x0)} | f(${vf(x0)})).`, 'd aus dem Berührpunkt: f(x₀) = k · x₀ + d.'],
     sol: [[`f ′(x) = ${pstr([2 * cs[0], cs[1]])}, k = f ′(${vf(x0)}) = ${vf(k)}`, ''], [`f(${vf(x0)}) = ${vf(y0)}`, 'Berührpunkt'], [`${vf(y0)} = ${vf(k)} · ${vpar(x0)} + d ⟹ d = ${vf(d)}`, ''], [`t(x) = ${pstr([k, d])}`, '']] }; } });
 vty('d3b', { uk: 'd3', lvl: 3, fmt: 'grafisch', title: 'Stelle mit vorgegebener Steigung', gen() {
   const a = pick([0.5, -0.5, 1, -1]), hh = vint(-2, 2), x = vint(-4, 4, [hh]), v = vint(-1, 2), k = 2 * a * (x - hh), f = t => a * (t - hh) * (t - hh) + v;
-  return { fmt: 'grafisch', q: `Abgebildet ist der Graph von f(x) = ${pstr([a, -2 * a * hh, a * hh * hh + v])}. Markiere auf der x-Achse die Stelle, an der die Tangente an den Graphen die Steigung ${vf(k)} hat.`, g: { kind: 'x', step: 1, max: 1, a: [x], plot: () => vplot({ x0: -5.5, x1: 5.5, y0: -6, y1: 8, xt: 1, yt: 2, fs: [f] }) },
+  return { bild: ([m], pl) => VB.anStelle(f, m, k, pl), fmt: 'grafisch', q: `Abgebildet ist der Graph von f(x) = ${pstr([a, -2 * a * hh, a * hh * hh + v])}. Markiere auf der x-Achse die Stelle, an der die Tangente an den Graphen die Steigung ${vf(k)} hat.`, g: { kind: 'x', step: 1, max: 1, a: [x], plot: () => vplot({ x0: -5.5, x1: 5.5, y0: -6, y1: 8, xt: 1, yt: 2, fs: [f] }) },
     tips: ['Gesucht ist die Stelle mit f ′(x) = ' + vf(k) + '.', `f ′(x) = ${pstr([2 * a, -2 * a * hh])}`],
     sol: [[`f ′(x) = ${pstr([2 * a, -2 * a * hh])}`, ''], [`${pstr([2 * a, -2 * a * hh])} = ${vf(k)} ⟹ x = ${vf(x)}`, '']] }; } });
 vty('d4a', { uk: 'd4', lvl: 2, fmt: 'mc', title: 'Welcher Graph ist f ′?', gen() {
   const p = vint(-3, 0), q = p + pick([2, 3, 4]), s = pick([1, -1]), k = s * 6 / ((q - p) * (q - p)) , fp = x => k * (x - p) * (x - q), f = x => k * (x * x * x / 3 - (p + q) * x * x / 2 + p * q * x);
   const off = f((p + q) / 2), F = x => f(x) - off, opts = [x => fp(x), x => -fp(x), x => k * (x - p - 1) * (x - q - 1), x => F(x)], o = shuffle([0, 1, 2, 3]);
-  return { fmt: 'mc', k: 1, grid: true, q: 'Oben siehst du den Graphen von f. Welcher der vier Graphen gehört zur Ableitungsfunktion f ′?', fig: el => { const pl = vplot({ x0: -4.5, x1: 4.5, y0: -6, y1: 6, yt: 2, fs: [F] }); el.append(pl.svg); },
+  return { bild: ([w]) => VB.streifen(F, opts[o[w]], p, q, ['Unter jedem Gipfel und jedem Tal von f geht f ′ durch null.', VB.D('Dein Graph') + ' geht an den richtigen Stellen durch null. Er liegt aber über der Achse, wo f fällt, und darunter, wo f steigt.', VB.D('Dein Graph') + ' geht neben den goldenen Linien durch null. Unter einem Gipfel oder Tal von f muss die Steigung null sein.', 'Das ist f selbst noch einmal. f ′ zeigt die Steigung von f, nicht die Höhe.'][o[w]]), fmt: 'mc', k: 1, grid: true, q: 'Oben siehst du den Graphen von f. Welcher der vier Graphen gehört zur Ableitungsfunktion f ′?', fig: el => { const pl = vplot({ x0: -4.5, x1: 4.5, y0: -6, y1: 6, yt: 2, fs: [F] }); el.append(pl.svg); },
     o: o.map(i => vmini(opts[i], -4.5, 4.5, -6, 6)), ok: [o.indexOf(0)],
     tips: ['Wo f einen Hoch- oder Tiefpunkt hat, hat f ′ eine Nullstelle.', 'Wo f steigt, liegt f ′ über der x-Achse.'],
     sol: [[`f hat Extremstellen bei ${vf(p)} und ${vf(q)}`, 'dort muss f ′ null sein'], [s > 0 ? 'f steigt links und rechts davon, fällt dazwischen' : 'f fällt links und rechts davon, steigt dazwischen', ''], [`also ist f ′ eine Parabel mit Nullstellen ${vf(p)} und ${vf(q)}, ${s > 0 ? 'nach oben' : 'nach unten'} offen`, '']] }; } });
@@ -7488,12 +7765,12 @@ vty('d5c', { uk: 'd5', lvl: 3, fmt: 'offen', title: 'Ableitung im Kontext deuten
 /* ================= Film 3 ================= */
 vty('k1a', { uk: 'k1', lvl: 1, fmt: 'num', title: 'Scheitel über f ′ = 0', gen() {
   const a = pick([1, -1, 2, -2, 0.5]), xe = vint(-4, 4), c = vint(-5, 5), cs = [a, -2 * a * xe, a * xe * xe + c];
-  return { fmt: 'num', q: `${vfp(cs)}. Berechne die Extremstelle und den Extremwert.`, inputs: [{ l: 'x =', a: xe }, { l: 'f(x) =', a: c }],
+  return { bild: V => VB.scheitel(x => peval(cs, x), V, xe, c), fmt: 'num', q: `${vfp(cs)}. Berechne die Extremstelle und den Extremwert.`, inputs: [{ l: 'x =', a: xe }, { l: 'f(x) =', a: c }],
     tips: ['Extremstelle: f ′(x) = 0.', `f ′(x) = ${pstr([2 * a, -2 * a * xe])}`], sol: [[`f ′(x) = ${pstr([2 * a, -2 * a * xe])} = 0 ⟹ x = ${vf(xe)}`, ''], [`f(${vf(xe)}) = ${vf(c)}`, a > 0 ? 'Tiefpunkt, die Parabel ist nach oben offen' : 'Hochpunkt, die Parabel ist nach unten offen']] }; } });
 vty('k1b', { uk: 'k1', lvl: 2, fmt: 'num', title: 'Hoch- und Tiefpunkt einer Kubik', gen() {
   let p, q; do { p = vint(-4, 2); q = p + pick([2, 4]); } while ((p + q) % 2);
   const d = vint(-5, 5), cs = [1, -3 * (p + q) / 2, 3 * p * q, d];
-  return { fmt: 'num', q: `${vfp(cs)}. Berechne die Stelle des Hochpunkts und die Stelle des Tiefpunkts.`, inputs: [{ l: 'x<sub>H</sub> =', a: p }, { l: 'x<sub>T</sub> =', a: q }],
+  return { bild: V => VB.gipfel(x => peval(cs, x), V, [p, q], ['Hochpunkt', 'Tiefpunkt']), fmt: 'num', q: `${vfp(cs)}. Berechne die Stelle des Hochpunkts und die Stelle des Tiefpunkts.`, inputs: [{ l: 'x<sub>H</sub> =', a: p }, { l: 'x<sub>T</sub> =', a: q }],
     tips: [`f ′(x) = ${pstr([3, -3 * (p + q), 3 * p * q])} = 0`, 'Hoch oder tief? f ″ einsetzen: negativ heißt Hochpunkt.'],
     sol: [[`f ′(x) = ${pstr([3, -3 * (p + q), 3 * p * q])} = 3 · (${pstr([1, -(p + q), p * q])})`, ''], [`x² ${vs(-(p + q))}x ${vs(p * q)} = 0 ⟹ x = ${vf(p)} oder x = ${vf(q)}`, ''], [`f ″(x) = ${pstr([6, -3 * (p + q)])}: f ″(${vf(p)}) = ${vf(6 * p - 3 * (p + q))} < 0, f ″(${vf(q)}) = ${vf(6 * q - 3 * (p + q))} > 0`, `Hochpunkt bei ${vf(p)}, Tiefpunkt bei ${vf(q)}`]] }; } });
 vty('k1c', { uk: 'k1', lvl: 3, fmt: 'mc', title: 'Zwei Zahlen an einer Stelle', gen() {
@@ -7503,7 +7780,7 @@ vty('k1c', { uk: 'k1', lvl: 3, fmt: 'mc', title: 'Zwei Zahlen an einer Stelle', 
     tips: ['f ′ = 0: waagrechte Tangente.', 'f ″ < 0 heißt negativ gekrümmt, ein Gipfel. f ″ > 0 heißt positiv gekrümmt, eine Mulde.'], sol: [[`f ′(${vf(x)}) = 0: waagrechte Tangente`, ''], [`f ″(${vf(x)}) ${s < 0 ? '< 0: negativ gekrümmt' : '> 0: positiv gekrümmt'}`, ''], [`also ${s < 0 ? 'Hochpunkt' : 'Tiefpunkt'}`, '']] }; } });
 vty('k2a', { uk: 'k2', lvl: 2, fmt: 'num', title: 'Wendestelle und Wendetangente', gen() {
   const a = pick([1, -1, 2, -2]), xw = vint(-3, 3), c = vint(-6, 6), d = vint(-5, 5), cs = [a, -3 * a * xw, c, d], k = 3 * a * xw * xw - 6 * a * xw * xw + c;
-  return { fmt: 'num', q: `${vfp(cs)}. Berechne die Wendestelle und die Steigung der Wendetangente.`, inputs: [{ l: 'x<sub>W</sub> =', a: xw }, { l: 'k =', a: k }],
+  return { bild: V => VB.wende(x => peval(cs, x), V, xw, k), fmt: 'num', q: `${vfp(cs)}. Berechne die Wendestelle und die Steigung der Wendetangente.`, inputs: [{ l: 'x<sub>W</sub> =', a: xw }, { l: 'k =', a: k }],
     tips: ['Wendestelle: f ″(x) = 0.', `f ″(x) = ${pstr([6 * a, -6 * a * xw])}. Die Steigung ist f ′(x<sub>W</sub>).`],
     sol: [[`f ′(x) = ${pstr([3 * a, -6 * a * xw, c])}`, ''], [`f ″(x) = ${pstr([6 * a, -6 * a * xw])} = 0 ⟹ x = ${vf(xw)}`, ''], [`k = f ′(${vf(xw)}) = ${vf(k)}`, '']] }; } });
 vty('k2b', { uk: 'k2', lvl: 3, fmt: 'luecke', title: 'Krümmung und Monotonie', gen() {
@@ -7523,7 +7800,7 @@ vty('k3a', { uk: 'k3', lvl: 3, fmt: 'mc', title: 'Vom Graphen von f auf f ′ un
     vmc2([`f ′(${vf(p)}) = 0`, `f ″(${vf(m)}) = 0`, `f ′(x) < 0 für alle x im Intervall (${vf(p)}; ${vf(q)})`, `f ″(${vf(q)}) > 0`], [`f ′(${vf(m)}) = 0`, `f ″(${vf(p)}) > 0`, `f ′(x) < 0 für alle x im Intervall (${vf(q)}; ${vf(q + 1)})`, `f(${vf(p)}) = 0`, `f ″(${vf(q)}) = 0`])); } });
 vty('k3b', { uk: 'k3', lvl: 2, fmt: 'grafisch', title: 'Extremstellen am Graphen von f ′', gen() {
   const sat = Math.random() < .45, p = vint(-3, 1), q = p + rint(2, 3), fp = sat ? (x => .25 * (x - p) * (x - p) * (x - q)) : (x => .5 * (x - p) * (x - q));
-  return { fmt: 'grafisch', q: 'Abgebildet ist der Graph von f ′. Markiere auf der x-Achse alle Extremstellen von f.', g: { kind: 'x', step: 1, a: sat ? [q] : [p, q], plot: () => vplot({ x0: -4.5, x1: 5.5, y0: -5, y1: 5, yl: 'f ′(x)', fs: [fp] }) },
+  return { bild: (M, pl) => VB.wechsel(fp, M, sat ? [q] : [p, q], pl), fmt: 'grafisch', q: 'Abgebildet ist der Graph von f ′. Markiere auf der x-Achse alle Extremstellen von f.', g: { kind: 'x', step: 1, a: sat ? [q] : [p, q], plot: () => vplot({ x0: -4.5, x1: 5.5, y0: -5, y1: 5, yl: 'f ′(x)', fs: [fp] }) },
     tips: ['Extremstelle von f: Nullstelle von f ′ mit Vorzeichenwechsel.', 'Berührt f ′ die x-Achse nur, wechselt das Vorzeichen nicht. Dort liegt ein Sattelpunkt, keine Extremstelle.'],
     sol: sat ? [[`f ′ hat Nullstellen bei ${vf(p)} und ${vf(q)}`, ''], [`Bei ${vf(p)} berührt f ′ die Achse: kein Vorzeichenwechsel, Sattelpunkt`, ''], [`Extremstelle nur bei ${vf(q)}`, '']] : [[`f ′ hat Nullstellen bei ${vf(p)} und ${vf(q)}`, 'beide mit Vorzeichenwechsel'], [`Extremstellen bei ${vf(p)} und ${vf(q)}`, '']] }; } });
 vty('k3c', { uk: 'k3', lvl: 1, fmt: 'zuord', title: 'NEW zuordnen', gen() {
@@ -7538,17 +7815,17 @@ vty('k4a', { uk: 'k4', lvl: 3, fmt: 'mc', title: 'Steckbrief übersetzen', gen()
     vmc2([`f(${vf(a)}) = ${vf(b)}`, W ? `f ″(${vf(a)}) = 0` : `f ′(${vf(a)}) = 0`, `f(0) = ${vf(c)}`], [`f(${vf(b)}) = ${vf(a)}`, W ? `f ′(${vf(a)}) = 0` : `f ″(${vf(a)}) = 0`, `f ′(${vf(b)}) = 0`, `f ′(0) = ${vf(c)}`, `f(${vf(c)}) = 0`])); } });
 vty('k4b', { uk: 'k4', lvl: 2, fmt: 'num', title: 'Eine Funktion aufstellen', gen() {
   const x0 = pick([1, 2]), a = pick([-1, -0.5, 0.5, 1, 2, -2]), y0 = -2 * a * x0 ** 3, b = -3 * a * x0 * x0;
-  return { fmt: 'num', q: `Gesucht ist f(x) = a · x³ + b · x. Der Graph hat an der Stelle ${x0} eine waagrechte Tangente und geht durch den Punkt (${x0} | ${vf(y0)}).`, inputs: [{ l: 'a =', a, tol: .001 }, { l: 'b =', a: b, tol: .001 }],
+  return { bild: ([u, v]) => VB.steck(x => u * x ** 3 + v * x, x0, y0), fmt: 'num', q: `Gesucht ist f(x) = a · x³ + b · x. Der Graph hat an der Stelle ${x0} eine waagrechte Tangente und geht durch den Punkt (${x0} | ${vf(y0)}).`, inputs: [{ l: 'a =', a, tol: .001 }, { l: 'b =', a: b, tol: .001 }],
     tips: [`Bedingungen: f ′(${x0}) = 0 und f(${x0}) = ${vf(y0)}.`, `f ′(x) = 3a · x² + b. Aus der ersten Gleichung: b = −${3 * x0 * x0}a.`],
     sol: [[`f ′(${x0}) = ${3 * x0 * x0}a + b = 0`, ''], [`f(${x0}) = ${x0 ** 3}a + ${x0}b = ${vf(y0)}`, ''], [`b = −${3 * x0 * x0}a einsetzen: ${x0 ** 3}a − ${3 * x0 ** 3}a = ${-2 * x0 ** 3}a = ${vf(y0)}`, ''], [`a = ${vf(a)}, b = ${vf(b)}`, '']] }; } });
 vty('k5a', { uk: 'k5', lvl: 2, fmt: 'num', title: 'Größtes Rechteck', gen() {
   const U = 4 * rint(3, 20), s = U / 4;
-  return { fmt: 'num', q: `Ein Rechteck hat den Umfang ${U} cm. Wie lang muss eine Seite sein, damit der Flächeninhalt maximal ist, und wie groß ist er dann?`, inputs: [{ l: 'x =', a: s, tol: .01, u: 'cm' }, { l: 'A =', a: s * s, tol: .01, u: 'cm²' }],
+  return { bild: ([x, A]) => VB.nah(x, s) ? { b: null, s: VB.nah(A, s * s) ? '' : `Die Seite stimmt. Die andere ist dann ${U / 2} − ${vf(s)} lang, und die Fläche ist das Produkt der beiden.` } : VB.nachbarn(x => x * (U / 2 - x), x, { max: U / 2, e: ' cm', E: ' cm²', leer: 'bleibt für die andere Seite nichts übrig.' }), fmt: 'num', q: `Ein Rechteck hat den Umfang ${U} cm. Wie lang muss eine Seite sein, damit der Flächeninhalt maximal ist, und wie groß ist er dann?`, inputs: [{ l: 'x =', a: s, tol: .01, u: 'cm' }, { l: 'A =', a: s * s, tol: .01, u: 'cm²' }],
     tips: [`Nebenbedingung: 2x + 2y = ${U}, also y = ${U / 2} − x.`, `Zielfunktion A(x) = x · (${U / 2} − x), ableiten und null setzen.`],
     sol: [[`y = ${U / 2} − x`, 'Nebenbedingung'], [`A(x) = x · (${U / 2} − x) = ${pstr([-1, U / 2, 0])}`, 'Zielfunktion'], [`A′(x) = ${pstr([-2, U / 2])} = 0 ⟹ x = ${vf(s)}`, 'A″ = −2 < 0: Maximum'], [`y = ${vf(s)}, A = ${vf(s * s)} cm²`, 'Das beste Rechteck ist ein Quadrat.']] }; } });
 vty('k5b', { uk: 'k5', lvl: 2, fmt: 'num', title: 'Weide am Fluss', gen() {
   const L = 4 * rint(10, 60), x = L / 4;
-  return { fmt: 'num', q: `Mit ${L} m Zaun soll eine rechteckige Weide an einem geraden Fluss eingezäunt werden. Am Fluss braucht es keinen Zaun. Wie lang sind die beiden Seiten quer zum Fluss, und wie groß ist die Fläche höchstens?`, inputs: [{ l: 'x =', a: x, tol: .01, u: 'm' }, { l: 'A =', a: L * L / 8, tol: .5, u: 'm²' }],
+  return { bild: ([v, A]) => VB.nah(v, x) ? { b: null, s: VB.nah(A, L * L / 8, .5) ? '' : `Die Seite quer zum Fluss stimmt. Für die andere bleiben ${L} − 2 · ${vf(x)} Meter Zaun. Daraus folgt die Fläche.` } : VB.nachbarn(x => x * (L - 2 * x), v, { max: L / 2, e: ' m', E: ' m²', leer: 'bleibt für die Seite am Fluss kein Zaun übrig.' }), fmt: 'num', q: `Mit ${L} m Zaun soll eine rechteckige Weide an einem geraden Fluss eingezäunt werden. Am Fluss braucht es keinen Zaun. Wie lang sind die beiden Seiten quer zum Fluss, und wie groß ist die Fläche höchstens?`, inputs: [{ l: 'x =', a: x, tol: .01, u: 'm' }, { l: 'A =', a: L * L / 8, tol: .5, u: 'm²' }],
     tips: [`Zwei Seiten quer (x), eine parallel (y): 2x + y = ${L}.`, `A(x) = x · (${L} − 2x)`],
     sol: [[`y = ${L} − 2x`, 'Nebenbedingung'], [`A(x) = x · (${L} − 2x) = ${pstr([-2, L, 0])}`, ''], [`A′(x) = ${pstr([-4, L])} = 0 ⟹ x = ${vf(x)} m`, ''], [`y = ${vf(L / 2)} m, A = ${vf(L * L / 8)} m²`, '']] }; } });
 vty('k5c', { uk: 'k5', lvl: 3, fmt: 'mc', title: 'Zielfunktion erkennen', gen() {
@@ -7557,18 +7834,18 @@ vty('k5c', { uk: 'k5', lvl: 3, fmt: 'mc', title: 'Zielfunktion erkennen', gen() 
   return { fmt: 'mc', k: 1, q: `Ein Rechteck hat den Umfang ${U} cm, eine Seite ist x cm lang. Welche Funktion beschreibt den Flächeninhalt in Abhängigkeit von x?`, o: m.o, ok: m.ok, tips: [`2x + 2y = ${U}`, 'Die Fläche ist x · y.'], sol: [[`y = ${H} − x`, ''], [`A(x) = x · (${H} − x)`, '']] }; } });
 vty('k5d', { uk: 'k5', lvl: 3, fmt: 'num', title: 'Schachtel ohne Deckel', gen() {
   const a = 6 * rint(2, 8), x = a / 6, V = x * (a - 2 * x) ** 2;
-  return { fmt: 'num', q: `Aus einem quadratischen Karton mit ${a} cm Seitenlänge werden an den Ecken Quadrate mit der Seitenlänge x ausgeschnitten und die Ränder hochgebogen. Für welches x wird das Volumen der Schachtel maximal?`, inputs: [{ l: 'x =', a: x, tol: .01, u: 'cm' }],
+  return { bild: ([v]) => VB.nachbarn(x => x * (a - 2 * x) ** 2, v, { max: a / 2, e: ' cm', E: ' cm³', leer: 'bleibt vom Boden nichts übrig.' }), fmt: 'num', q: `Aus einem quadratischen Karton mit ${a} cm Seitenlänge werden an den Ecken Quadrate mit der Seitenlänge x ausgeschnitten und die Ränder hochgebogen. Für welches x wird das Volumen der Schachtel maximal?`, inputs: [{ l: 'x =', a: x, tol: .01, u: 'cm' }],
     tips: [`V(x) = x · (${a} − 2x)²`, `V′(x) = (${a} − 2x)² − 4x · (${a} − 2x) = (${a} − 2x)(${a} − 6x)`],
     sol: [[`V(x) = x · (${a} − 2x)², Definitionsmenge 0 < x < ${a / 2}`, ''], [`V′(x) = (${a} − 2x)(${a} − 6x) = 0`, ''], [`x = ${a / 2} fällt weg (Rand), also x = ${vf(x)} cm`, `V = ${vf(V)} cm³`]] }; } });
 
 /* ================= Film 4 ================= */
 vty('n1a', { uk: 'n1', lvl: 1, fmt: 'num', title: 'Grenzwert durch Kürzen', gen() {
   const a = vint(-5, 5, [0]);
-  return { fmt: 'num', q: `Berechne lim<sub>x → ${vf(a)}</sub> ${fr('x² − ' + vf(a * a), vx(a))}.`, inputs: [{ l: 'Grenzwert =', a: 2 * a }],
+  return { bild: ([v]) => VB.loch(x => x + a, a, 2 * a, v), fmt: 'num', q: `Berechne lim<sub>x → ${vf(a)}</sub> ${fr('x² − ' + vf(a * a), vx(a))}.`, inputs: [{ l: 'Grenzwert =', a: 2 * a }],
     tips: ['Einsetzen ergibt 0 : 0. Erst kürzen.', `x² − ${a * a} = ${vx(a)} · ${vx(-a)}`], sol: [[`x² − ${a * a} = ${vx(a)} · ${vx(-a)}`, '3. binomische Formel'], [`Kürzen: ${vx(-a)}`, 'erlaubt, solange x ≠ ' + vf(a)], [`x → ${vf(a)}: ${vf(a)} + ${vpar(a)} = ${vf(2 * a)}`, '']] }; } });
 vty('n1b', { uk: 'n1', lvl: 2, fmt: 'num', title: 'Loch in einer Kurve', gen() {
   const [r, s] = vdistinct(2, -5, 5), cs = vroots([r, s]);
-  return { fmt: 'num', q: `f(x) = ${fr(pstr(cs), vx(r))} ist an der Stelle ${vf(r)} nicht definiert. Welchem Wert nähern sich die Funktionswerte für x → ${vf(r)}?`, inputs: [{ l: 'Grenzwert =', a: r - s }],
+  return { bild: ([v]) => VB.loch(x => x - s, r, r - s, v), fmt: 'num', q: `f(x) = ${fr(pstr(cs), vx(r))} ist an der Stelle ${vf(r)} nicht definiert. Welchem Wert nähern sich die Funktionswerte für x → ${vf(r)}?`, inputs: [{ l: 'Grenzwert =', a: r - s }],
     tips: ['Zähler in Linearfaktoren zerlegen.', `Der Zähler hat die Nullstelle ${vf(r)}, also den Faktor ${vx(r)}.`], sol: [[`${pstr(cs)} = ${vx(r)} · ${vx(s)}`, ''], [`f(x) = ${vx(s)} für x ≠ ${vf(r)}`, 'gekürzt'], [`x → ${vf(r)}: ${vf(r)} − ${vpar(s)} = ${vf(r - s)}`, '']] }; } });
 vty('n1c', { uk: 'n1', lvl: 3, fmt: 'mc', title: 'Grenzwert am Graphen', gen() {
   const a = vint(-2, 3), L = vint(-2, 3), R = vint(-2, 3, [L]), fa = pick([L, R]);
@@ -7584,7 +7861,7 @@ vty('n2a', { uk: 'n2', lvl: 3, fmt: 'mc', title: 'Stetig und differenzierbar', g
       ['Jede stetige Funktion ist an jeder Stelle differenzierbar.', 'Eine Funktion mit Sprungstelle kann an dieser Stelle differenzierbar sein.', 'Die Funktion f(x) = |x| ist an der Stelle 0 nicht stetig.', 'Polynomfunktionen haben mindestens eine Stelle, an der sie nicht stetig sind.', 'Ist f an der Stelle a stetig, so hat der Graph dort eine waagrechte Tangente.'])); } });
 vty('n2b', { uk: 'n2', lvl: 2, fmt: 'num', title: 'Stetig zusammensetzen', gen() {
   const a = vint(-2, 3), c = vint(-3, 3), m = vint(-3, 3, [0]), d = a * a + c - m * a;
-  return { fmt: 'num', q: `f(x) = x² ${vs(c)} für x &lt; ${vf(a)} und f(x) = ${pstr([m, 0]).replace(/^x$/, 'x')} + d für x ≥ ${vf(a)}. Wie groß muss d sein, damit f an der Stelle ${vf(a)} stetig ist?`, inputs: [{ l: 'd =', a: d }],
+  return { bild: ([v]) => VB.naht(x => x * x + c, x => m * x + v, a, v), fmt: 'num', q: `f(x) = x² ${vs(c)} für x &lt; ${vf(a)} und f(x) = ${pstr([m, 0]).replace(/^x$/, 'x')} + d für x ≥ ${vf(a)}. Wie groß muss d sein, damit f an der Stelle ${vf(a)} stetig ist?`, inputs: [{ l: 'd =', a: d }],
     tips: ['Stetig heißt: Die beiden Teile treffen sich an der Nahtstelle.', `Linker Teil bei ${vf(a)}: ${vf(a * a + c)}.`], sol: [[`links: ${vpar(a)}² ${vs(c)} = ${vf(a * a + c)}`, ''], [`rechts: ${vf(m)} · ${vpar(a)} + d = ${vf(m * a)} + d`, ''], [`${vf(m * a)} + d = ${vf(a * a + c)} ⟹ d = ${vf(d)}`, '']] }; } });
 vty('n3a', { uk: 'n3', lvl: 1, fmt: 'zuord', title: 'Neue Ableitungen zuordnen', gen() {
   const P = [['sin x', 'cos x'], ['cos x', '−sin x'], ['eˣ', 'eˣ'], ['ln x', '1/x'], ['3 sin x', '3 cos x'], ['2 cos x', '−2 sin x'], ['4eˣ', '4eˣ'], ['5 ln x', '5/x'], ['2ˣ', 'ln 2 · 2ˣ']];
@@ -7594,26 +7871,26 @@ vty('n3a', { uk: 'n3', lvl: 1, fmt: 'zuord', title: 'Neue Ableitungen zuordnen',
     tips: ['(sin x)′ = cos x, (cos x)′ = −sin x', '(eˣ)′ = eˣ, (ln x)′ = 1/x, Faktoren bleiben stehen.'], sol: two.map(t => [`(${t[0]})′ = ${t[1]}`, ''])}; } });
 vty('n3b', { uk: 'n3', lvl: 2, fmt: 'num', title: 'Ableiten an der Stelle 0', gen() {
   const a = vint(-5, 5, [0]), b = vint(-5, 5, [0]), c = vint(-4, 4);
-  return { fmt: 'num', q: `f(x) = ${vf(a)} · sin x ${vs(b)} · eˣ ${vs(c)} · x². Berechne f ′(0).`, inputs: [{ l: 'f ′(0) =', a: a + b }],
+  return { bild: ([v]) => VB.tang(x => a * Math.sin(x) + b * Math.exp(x) + c * x * x, 0, a + b, v, { w: 1.1, vor: VB.nah(v, b) ? 'Schau dir cos 0 noch einmal an.' : VB.nah(v, a) ? 'Schau dir e⁰ noch einmal an.' : '' }), fmt: 'num', q: `f(x) = ${vf(a)} · sin x ${vs(b)} · eˣ ${vs(c)} · x². Berechne f ′(0).`, inputs: [{ l: 'f ′(0) =', a: a + b }],
     tips: [`f ′(x) = ${vf(a)} · cos x ${vs(b)} · eˣ ${vs(2 * c)} · x`, 'cos 0 = 1, e⁰ = 1'], sol: [[`f ′(x) = ${vf(a)} cos x ${vs(b)} eˣ ${vs(2 * c)} x`, ''], [`f ′(0) = ${vf(a)} · 1 ${vs(b)} · 1 + 0 = ${vf(a + b)}`, '']] }; } });
 vty('n3c', { uk: 'n3', lvl: 3, fmt: 'mc', title: 'Ableitung von ln', gen() {
   const a = vint(2, 9), x0 = pick([1, 2, 4, 5, 10]), v = a / x0;
   const m = vsh(vf(v, 3), [vf(a, 3), vf(a * Math.log(x0), 3), vf(1 / x0, 3), vf(a * x0, 3), vf(x0 / a, 3)]);
-  return { fmt: 'mc', k: 1, q: `Gegeben ist f(x) = ${a} · ln x. Wie groß ist f ′(${x0})?`, o: m.o, ok: m.ok, tips: ['(ln x)′ = 1/x', 'Der Faktor bleibt stehen.'], sol: [[`f ′(x) = ${a} / x`, ''], [`f ′(${x0}) = ${a} / ${x0} = ${vf(v, 3)}`, '']] }; } });
+  return { fehl: m.o.map(x => ([[a, 'Das ist nur der Faktor. Die Ableitung von ln x gehört noch dazu.'], [a * Math.log(x0), `Das ist f(${x0}), der Funktionswert.`], [1 / x0, `Der Faktor ${a} fehlt noch.`], [a * x0, 'Aus ln x wird 1/x. Also wird dividiert.'], [x0 / a, 'Zähler und Nenner sind vertauscht.']].find(z => vf(z[0], 3) === x) || [])[1] || ''), fmt: 'mc', k: 1, q: `Gegeben ist f(x) = ${a} · ln x. Wie groß ist f ′(${x0})?`, o: m.o, ok: m.ok, tips: ['(ln x)′ = 1/x', 'Der Faktor bleibt stehen.'], sol: [[`f ′(x) = ${a} / x`, ''], [`f ′(${x0}) = ${a} / ${x0} = ${vf(v, 3)}`, '']] }; } });
 vty('n4a', { uk: 'n4', lvl: 2, fmt: 'mc', title: 'Kettenregel erkennen', gen() {
   const k = vint(2, 6), a = vint(2, 5), b = vint(1, 6), n = vint(3, 5), T = pick([
-    [`sin(${k}x)`, `${k} cos(${k}x)`, [`cos(${k}x)`, `${k} sin(${k}x)`, `−${k} cos(${k}x)`, `cos(${k})`, `${k}x · cos(${k}x)`]],
-    [`e<sup>${k}x</sup>`, `${k}e<sup>${k}x</sup>`, [`e<sup>${k}x</sup>`, `${k}x · e<sup>${k}x − 1</sup>`, `e<sup>${k}</sup>`, `${k}e<sup>x</sup>`, `x · e<sup>${k}x</sup>`]],
-    [`(${a}x + ${b})<sup>${n}</sup>`, `${n * a} · (${a}x + ${b})<sup>${n - 1}</sup>`, [`${n} · (${a}x + ${b})<sup>${n - 1}</sup>`, `${a} · (${a}x + ${b})<sup>${n - 1}</sup>`, `${n * a} · (${a}x + ${b})<sup>${n}</sup>`, `${n} · ${a}x<sup>${n - 1}</sup>`, `(${a})<sup>${n}</sup>`]]]);
+    [`sin(${k}x)`, `${k} cos(${k}x)`, [`cos(${k}x)`, `${k} sin(${k}x)`, `−${k} cos(${k}x)`, `cos(${k})`, `${k}x · cos(${k}x)`], ['Die innere Ableitung fehlt.', 'Aus dem Sinus wird außen der Kosinus.', 'Das Minus gehört zur Ableitung des Kosinus, nicht zu der des Sinus.', 'Innen bleibt alles stehen, auch das x.', 'Dazu kommt die innere Ableitung, nicht die innere Funktion.']],
+    [`e<sup>${k}x</sup>`, `${k}e<sup>${k}x</sup>`, [`e<sup>${k}x</sup>`, `${k}x · e<sup>${k}x − 1</sup>`, `e<sup>${k}</sup>`, `${k}e<sup>x</sup>`, `x · e<sup>${k}x</sup>`], ['Die innere Ableitung fehlt.', 'Das ist die Potenzregel. Hier steht das x aber im Exponenten.', 'Innen bleibt alles stehen, auch das x.', 'Der Faktor stimmt, der Exponent muss aber unverändert bleiben.', 'Dazu kommt die innere Ableitung, also die Zahl vor dem x.']],
+    [`(${a}x + ${b})<sup>${n}</sup>`, `${n * a} · (${a}x + ${b})<sup>${n - 1}</sup>`, [`${n} · (${a}x + ${b})<sup>${n - 1}</sup>`, `${a} · (${a}x + ${b})<sup>${n - 1}</sup>`, `${n * a} · (${a}x + ${b})<sup>${n}</sup>`, `${n} · ${a}x<sup>${n - 1}</sup>`, `(${a})<sup>${n}</sup>`], ['Die innere Ableitung fehlt.', 'Auch die Hochzahl wandert nach vorn.', 'Die Hochzahl sinkt beim Ableiten um 1.', 'Die Klammer bleibt stehen, wie sie ist.', 'Innen bleibt alles stehen, abgeleitet wird zuerst nur außen.']]]);
   const m = vsh(T[1], T[2]);
-  return { fmt: 'mc', k: 1, q: `Welche Funktion ist die Ableitung von f(x) = ${T[0]}?`, o: m.o.map(x => 'f ′(x) = ' + x), ok: m.ok, tips: ['Äußere Ableitung mal innere Ableitung.', 'Die innere Funktion bleibt in der äußeren Ableitung unverändert stehen.'], sol: [[`innen: ${T[0].includes('sin') ? k + 'x' : T[0].includes('e') ? k + 'x' : a + 'x + ' + b}, innere Ableitung ${T[0].includes('(') ? a : k}`, ''], [`f ′(x) = ${T[1]}`, '']] }; } });
+  return { fehl: m.o.map(x => T[3][T[2].indexOf(x)] || ''), fmt: 'mc', k: 1, q: `Welche Funktion ist die Ableitung von f(x) = ${T[0]}?`, o: m.o.map(x => 'f ′(x) = ' + x), ok: m.ok, tips: ['Äußere Ableitung mal innere Ableitung.', 'Die innere Funktion bleibt in der äußeren Ableitung unverändert stehen.'], sol: [[`innen: ${T[0].includes('sin') ? k + 'x' : T[0].includes('e') ? k + 'x' : a + 'x + ' + b}, innere Ableitung ${T[0].includes('(') ? a : k}`, ''], [`f ′(x) = ${T[1]}`, '']] }; } });
 vty('n4b', { uk: 'n4', lvl: 2, fmt: 'num', title: 'Kettenregel rechnen', gen() {
   const a = vint(-3, 3, [0]), b = vint(-3, 3), n = rint(2, 4), x0 = vint(-2, 2), v = n * a * Math.pow(a * x0 + b, n - 1);
-  return { fmt: 'num', q: `f(x) = (${pstr([a, b])})<sup>${n}</sup>. Berechne f ′(${vf(x0)}).`, inputs: [{ l: `f ′(${vf(x0)}) =`, a: v }],
+  return { bild: ([u]) => VB.tang(x => (a * x + b) ** n, x0, v, u, { w: 1, vor: a !== 1 && v && VB.nah(u * a, v) ? 'Da fehlt die innere Ableitung.' : '' }), fmt: 'num', q: `f(x) = (${pstr([a, b])})<sup>${n}</sup>. Berechne f ′(${vf(x0)}).`, inputs: [{ l: `f ′(${vf(x0)}) =`, a: v }],
     tips: [`f ′(x) = ${n} · (${pstr([a, b])})<sup>${n - 1}</sup> · ${vf(a)}`, `Innen bei x = ${vf(x0)}: ${vf(a * x0 + b)}`], sol: [[`f ′(x) = ${n} · (${pstr([a, b])})<sup>${n - 1}</sup> · ${vpar(a)}`, 'äußere mal innere Ableitung'], [`f ′(${vf(x0)}) = ${n} · ${vpar(a * x0 + b)}<sup>${n - 1}</sup> · ${vpar(a)} = ${vf(v)}`, '']] }; } });
 vty('n4c', { uk: 'n4', lvl: 3, fmt: 'num', title: 'Abbau im Körper', gen() {
   const c0 = pick([20, 40, 50, 80, 100]), k = pick([0.1, 0.2, 0.25, 0.3, 0.5]), t0 = rint(1, 6), v = -k * c0 * Math.exp(-k * t0);
-  return { fmt: 'num', q: `Die Konzentration eines Medikaments im Blut ist c(t) = ${c0} · e<sup>−${vf(k)}t</sup> (c in mg/l, t in Stunden). Berechne c′(${t0}) auf zwei Nachkommastellen.`, inputs: [{ l: `c′(${t0}) ≈`, a: v, tol: .011, u: 'mg/l pro h' }],
+  return { bild: ([u]) => VB.tang(t => c0 * Math.exp(-k * t), t0, v, u, { w: 2.4, ab: 0 }), fmt: 'num', q: `Die Konzentration eines Medikaments im Blut ist c(t) = ${c0} · e<sup>−${vf(k)}t</sup> (c in mg/l, t in Stunden). Berechne c′(${t0}) auf zwei Nachkommastellen.`, inputs: [{ l: `c′(${t0}) ≈`, a: v, tol: .011, u: 'mg/l pro h' }],
     tips: [`c′(t) = ${c0} · (−${vf(k)}) · e<sup>−${vf(k)}t</sup>`, 'Das Ergebnis ist negativ: Die Konzentration nimmt ab.'], sol: [[`c′(t) = ${vf(-k * c0)} · e<sup>−${vf(k)}t</sup>`, 'Kettenregel'], [`c′(${t0}) = ${vf(-k * c0)} · e<sup>${vf(-k * t0)}</sup> ≈ ${vf(v, 2)}`, `Nach ${t0} h sinkt die Konzentration um etwa ${vf(-v, 2)} mg/l pro Stunde.`]] }; } });
 
 /* ================= Film 5 ================= */
@@ -7625,7 +7902,7 @@ vty('s1a', { uk: 's1', lvl: 1, fmt: 'num', title: 'Fehlende Wahrscheinlichkeit',
     tips: ['Alle Wahrscheinlichkeiten zusammen ergeben 1.'], sol: [[`1 − (${ps.filter((_, i) => i !== k).map(p => vf(p)).join(' + ')})`, ''], [`= ${vf(ps[k])}`, '']] }; } });
 vty('s1b', { uk: 's1', lvl: 2, fmt: 'num', title: 'Erwartungswert berechnen', gen() {
   const xs = vdistinct(4, -3, 10).sort((a, b) => a - b), ps = vdist(4), E = xs.reduce((s, x, i) => s + x * ps[i], 0);
-  return { fmt: 'num', q: 'Berechne den Erwartungswert der Zufallsgröße X.' + vtab(xs, ps.map(p => vf(p))), inputs: [{ l: 'E(X) =', a: E, tol: .001 }],
+  return { bild: ([v]) => VB.wippe(xs, ps, E, v), fmt: 'num', q: 'Berechne den Erwartungswert der Zufallsgröße X.' + vtab(xs, ps.map(p => vf(p))), inputs: [{ l: 'E(X) =', a: E, tol: .001 }],
     tips: ['E(X) = x₁ · p₁ + x₂ · p₂ + …'], sol: [[xs.map((x, i) => `${vpar(x)} · ${vf(ps[i])}`).join(' + '), ''], [`= ${vf(E, 3)}`, 'im Mittel über sehr viele Versuche']] }; } });
 vty('s1c', { uk: 's1', lvl: 3, fmt: 'num', title: 'Ein faires Spiel', gen() {
   const n = pick([6, 8, 10]), g = [pick([2, 3, 4]), pick([5, 6, 8]), pick([10, 15, 20])], k = [rint(1, 2), 1, 1], E = g.reduce((s, x, i) => s + x * k[i] / n, 0);
@@ -7752,7 +8029,7 @@ function vTag() {
     if (i < 0) { draw(-1); if (T.fin !== T.d) { T.fin = T.d; T.run = (T.run || 0) + 1; VS.m += 3; vsave(); vTop(); } const g = T.ok.filter(Boolean).length;
       host.append(h('div', { class: 'vempty' }, h('b', {}, `Tagesbild fertig, ${g} von ${T.ids.length} ohne Lösungsweg.`), h('p', {}, `Drei Lux gibt es für das ganze Tagesbild. ${T.run > 1 ? T.run + ' Tage in Folge.' : 'Morgen wartet das nächste.'}`))); nx.append(h('a', { class: 'btn', href: '#via' }, 'Zur Übersicht'), h('a', { class: 'btn primary', href: '#via/tr/alle' }, 'Weiter üben')); return; }
     draw(i); const ty = VTY[T.ids[i]]; if (!ty) { T.ok[i] = false; return one(); }
-    vCard(ty, host, { onDone: ok => { T.ok[i] = !!ok; vsave(); draw(i); nx.innerHTML = ''; nx.append(btn(T.ids.some((_, k) => T.ok[k] === undefined || T.ok[k] === null) ? 'Nächste Aufgabe' : 'Auswertung', one, 'primary big')); } });
+    vCard(ty, host, { spaeter: true, onDone: ok => { T.ok[i] = !!ok; vsave(); draw(i); nx.innerHTML = ''; nx.append(btn(T.ids.some((_, k) => T.ok[k] === undefined || T.ok[k] === null) ? 'Nächste Aufgabe' : 'Auswertung', one, 'primary big')); } });
   }; one();
 }
 /* Genau eine Aufgabenart, mit immer neuen Zahlen */
@@ -7768,15 +8045,15 @@ function vStunde(ch) {
   const pool = shuffle(vShort(ch)).filter(t => { const x = t.gen(); return !x.fig && !(x.o || []).some(o => o.includes('<svg')) && !(x.q || '').includes('<svg'); }), picks = []; pool.forEach(t => { if (picks.length < 4 && !picks.some(x => x.uk === t.uk)) picks.push(t); }); pool.forEach(t => { if (picks.length < 4 && !picks.includes(t)) picks.push(t); });
   const clock = h('span', { class: 'vclock' }, '5:00'); let left = 300, iv = null; const run = btn('Uhr starten', () => { if (iv) { clearInterval(iv); iv = null; run.textContent = 'Uhr weiter'; return; } run.textContent = 'Uhr anhalten'; iv = setInterval(() => { if (!clock.isConnected) return clearInterval(iv); left--; clock.textContent = `${Math.floor(left / 60)}:${String(Math.max(0, left % 60)).padStart(2, '0')}`; if (left <= 0) { clearInterval(iv); iv = null; clock.classList.add('aus'); run.disabled = true; } }, 1000); });
   const A = [], grid = h('div', { class: 'vst4' }, picks.map((ty, i) => { const t = ty.gen(), c = h('section', {}, h('b', { class: 'vstn4' }, i + 1)); A.push(vRender(t, c, {})); return c; }));
-  const sol = btn('Lösungen zeigen', () => { A.forEach(a => { a.solve(); a.mark && a.mark(); }); grid.classList.add('sol'); sol.disabled = true; }, 'primary');
+  const sol = btn('Lösungen zeigen', () => { A.forEach(a => { a.solve(); a.mark && a.mark(); }); grid.classList.add('sol'); [...grid.children].forEach((c, i) => c.append(h('p', { class: 'vst4t' }, vukOf(picks[i].uk).short))); sol.disabled = true; }, 'primary');
   P.append(h('div', { class: 'vsth' }, vChapSeg(ch, 'stunde'), h('span', { class: 'vsp' }), clock, run, sol, btn('Neue Aufgaben', () => vStunde(ch)), h('a', { class: 'btn ghost', href: '#via/klasse/' + ch }, 'Eine Aufgabe groß')), grid);
 }
 function vKlasse(ch) {
   ch = ch || 'alle'; const P = vShell('Eine Aufgabe groß', '<a href="#via">Dunkelkammer</a> · Eine Aufgabe groß'); vRail('via/klasse'); P.classList.add('vbeam');
   const pool = VUK.filter(u => vOn(u.id) && (ch === 'alle' || viaOf(u.via).ch === ch)).flatMap(u => u.types).filter(vReg); if (!pool.length) { P.append(h('p', {}, 'Im eingestellten Stoff gibt es dazu keine Aufgaben.')); return; }
-  const big = h('div', { class: 'vbig1' }), bar = h('div', { class: 'vsth' }); let api = null, t = null;
-  const one = () => { big.innerHTML = ''; const ty = pick(pool); t = ty.gen(); const z = h('div', { class: 'zin' }, h('p', { class: 'vhint' }, vukOf(ty.uk).short)); big._ro = null; big.append(z); api = vRender(t, z, {}); solb.disabled = false; requestAnimationFrame(() => fitZoom(big)); };
-  const solb = btn('Auflösen', () => { api.solve(); api.mark && api.mark(); const l = h('ol', { class: 'vsol' }, t.sol.map(([a, b]) => h('li', { class: 'in' }, h('span', { html: a }), b ? h('small', { html: b }) : null))); big.firstChild.append(l); solb.disabled = true; }, 'primary');
+  const big = h('div', { class: 'vbig1' }), bar = h('div', { class: 'vsth' }); let api = null, t = null, th = null, tn = '';
+  const one = () => { big.innerHTML = ''; const ty = pick(pool); t = ty.gen(); tn = vukOf(ty.uk).short; th = h('p', { class: 'vhint' }, 'Welches Thema ist das?'); const z = h('div', { class: 'zin' }, th); big._ro = null; big.append(z); api = vRender(t, z, {}); solb.disabled = false; requestAnimationFrame(() => fitZoom(big)); };
+  const solb = btn('Auflösen', () => { th.textContent = 'Thema: ' + tn; api.solve(); api.mark && api.mark(); const l = h('ol', { class: 'vsol' }, t.sol.map(([a, b]) => h('li', { class: 'in' }, h('span', { html: a }), b ? h('small', { html: b }) : null))); big.firstChild.append(l); solb.disabled = true; }, 'primary');
   bar.append(vChapSeg(ch, 'klasse'), h('span', { class: 'vsp' }), solb, btn('Nächste Aufgabe', one), h('a', { class: 'btn ghost', href: '#via/stunde/' + ch }, 'Vier Aufgaben')); P.append(bar, big); one();
 }
 
